@@ -17,8 +17,9 @@
   <url>
     <loc>https://econforyouth.com/opportunities/volunteer</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
   </url>
+
   <url>
     <loc>https://econforyouth.com/opportunities/roles/role-content-researcher</loc>
     <changefreq>monthly</changefreq>
@@ -26,15 +27,22 @@
   </url>
 
   <url>
+    <loc>https://econforyouth.com/opportunities/roles/role-chapter-lead
+</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
     <loc>https://econforyouth.com/opportunities/roles/role-graphic-designer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://econforyouth.com/opportunities/roles/role-staff-writer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
 
   <url>
