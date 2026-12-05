@@ -9,9 +9,9 @@
   </url>
 
   <url>
-    <loc>https://econforyouth.com/articles</loc>
+    <loc>https://econforyouth.com/articles/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
   </url>
 
   <url>
@@ -127,5 +127,22 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://econforyouth.com/articles/written-articles/article-the-melting-frontier</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://econforyouth.com/articles/written-articles/article-tulip-mania</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://econforyouth.com/articles/written-articles/article-remobilization-of-legacy-pollutants-by-flood-events</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
 </urlset>
