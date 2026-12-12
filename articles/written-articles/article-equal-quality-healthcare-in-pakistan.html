@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Equal-Quality Healthcare in Pakistan | Econ For Youth</title>
+<meta name="description" content="An exploratory survey of 115 respondents, mostly students, on whether quality healthcare in Pakistan should be a right or depend on ability to pay. An Econ For Youth article by Rana Muhammad Umar Shahid.">
+<link rel="canonical" href="https://econforyouth.com/articles/equal-quality-healthcare-in-pakistan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Rana Muhammad Umar Shahid">
+<meta name="theme-color" content="#1f4d3a">
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="Econ For Youth">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://econforyouth.com/articles/equal-quality-healthcare-in-pakistan">
+<meta property="og:title" content="Equal-Quality Healthcare in Pakistan | Econ For Youth">
+<meta property="og:description" content="An exploratory survey of 115 respondents, mostly students, on whether quality healthcare in Pakistan should be a right or depend on ability to pay. An Econ For Youth article by Rana Muhammad Umar Shahid.">
+<meta property="og:image" content="https://econforyouth.com/assets/og-image.jpg">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Equal-Quality Healthcare in Pakistan | Econ For Youth">
+<meta name="twitter:description" content="An exploratory survey of 115 respondents, mostly students, on whether quality healthcare in Pakistan should be a right or depend on ability to pay. An Econ For Youth article by Rana Muhammad Umar Shahid.">
+<meta name="twitter:image" content="https://econforyouth.com/assets/og-image.jpg">
+
+<link rel="apple-touch-icon" sizes="180x180" href="https://econforyouth.com/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://econforyouth.com/icons/android-chrome-512x512.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://econforyouth.com/icons/android-chrome-192x192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Montserrat:ital,wght@0,100;0,400;0,500;0,600;0,700;1,500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101d16;
+    --paper:#f6f4ec;
+    --paper-dim:#ece8db;
+    --forest:#1f4d3a;
+    --forest-deep:#122b20;
+    --lime:#c6ff6b;
+    --pink:#ff5fa2;
+    --line: rgba(16,29,22,.16);
+    --line-strong: rgba(16,29,22,.4);
+    --display: 'Source Serif 4', Georgia, serif;
+    --body: 'Montserrat', sans-serif;
+    --mono: 'Space Mono', monospace;
+    --maxw: 1180px;
+    --article-w: 720px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.55;
+    overflow-x:hidden;
+    opacity:0;
+    transition:opacity .5s ease;
+  }
+  body.loaded{opacity:1;}
+  ::selection{background:#f6dbdf;color:var(--ink);}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    color:var(--ink);
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;background:var(--pink);border-radius:50%;display:inline-block;}
+
+  h1,h2,h3{font-family:var(--display); font-weight:600; letter-spacing:0; color:var(--ink);}
+
+  .btn{
+    font-family:var(--mono);
+    font-size:13px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    border:1.5px solid var(--ink);
+    padding:13px 22px;
+    background:transparent;
+    border-radius:999px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+    transition: color .35s ease, border-color .35s ease;
+  }
+  .btn::before{
+    content:"";
+    position:absolute; inset:0;
+    background:var(--ink);
+    transform:translateY(101%);
+    transition:transform .35s cubic-bezier(.6,0,.3,1);
+    z-index:0;
+  }
+  .btn span{position:relative; z-index:1; transition:color .35s ease;}
+  .btn:hover{color:var(--paper);}
+  .btn:hover::before{transform:translateY(0);}
+  .btn.solid{background:var(--ink); color:var(--paper);}
+  .btn.solid::before{background:var(--lime);}
+  .btn.solid:hover{color:var(--ink);}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed; top:0; left:0; right:0; z-index:150;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 28px;
+    transition:background .3s ease, border-color .3s ease;
+    border-bottom:1px solid transparent;
+  }
+  nav.scrolled{background:rgba(246,244,236,.86); backdrop-filter:blur(10px); border-color:var(--line);}
+  .nav-logo{
+    display:flex; align-items:center; gap:10px;
+    font-family:'Bricolage Grotesque', sans-serif; font-weight:700; font-size:17px;
+  }
+  .nav-globe{width:22px;height:22px;}
+  .nav-links{display:flex; gap:28px; font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em;}
+  .nav-links a{position:relative; padding-bottom:3px;}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1.5px;background:var(--forest);transition:width .3s ease;}
+  .nav-links a:hover::after{width:100%;}
+  .nav-links a.current::after{width:100%;}
+  @media (max-width:720px){ .nav-links{display:none;} }
+
+  .nav-right{display:flex; align-items:center; gap:28px;}
+  .nav-cta{
+    padding:8px 16px;
+    border:1.5px solid var(--ink);
+    border-radius:999px;
+    transition:background .3s ease, color .3s ease;
+    font-family:var(--mono);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    position:relative;
+  }
+  .nav-cta::after{ display:none; }
+  .nav-cta:hover{ background:var(--ink); color:var(--paper); }
+  @media (max-width:720px){ .nav-cta{display:none;} }
+
+  .nav-burger{
+    display:none;
+    flex-direction:column;
+    justify-content:space-between;
+    width:26px; height:18px;
+    background:none; border:none; padding:0; cursor:pointer;
+    z-index:110;
+  }
+  .nav-burger span{
+    display:block; width:100%; height:2px;
+    background:var(--ink);
+    border-radius:2px;
+    transition:transform .3s ease, opacity .3s ease;
+  }
+  .nav-burger.open span:nth-child(1){ transform:translateY(8px) rotate(45deg); }
+  .nav-burger.open span:nth-child(2){ opacity:0; }
+  .nav-burger.open span:nth-child(3){ transform:translateY(-8px) rotate(-45deg); }
+
+  .mobile-nav{
+    display:none;
+    position:fixed;
+    top:0; left:0; right:0;
+    background:var(--paper);
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    padding:88px 28px 28px;
+    height:auto;
+    transform:translateY(-100%);
+    transition:transform .4s cubic-bezier(.2,.7,.3,1);
+    z-index:105;
+    font-family:var(--mono);
+    font-size:15px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    border-bottom:1px solid var(--line-strong);
+    box-shadow:0 20px 40px -24px rgba(0,0,0,.3);
+  }
+  .mobile-nav.open{ transform:translateY(0); }
+
+  @media (max-width:720px){
+    .nav-burger{ display:flex; }
+    .mobile-nav{ display:flex; }
+  }
+
+  /* ---------- ARTICLE HEADER ---------- */
+  .article-header{
+    padding:150px 0 50px;
+    background: linear-gradient(356deg, rgba(246, 244, 236, 1) 0%, rgba(209, 255, 240, 0.77) 91%, rgba(246, 244, 236, 1) 100%);
+    border-bottom:1px solid var(--line-strong);
+  }
+  .article-header .inner{max-width:var(--article-w); margin:0 auto;}
+  .back-link{
+    font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase;
+    display:inline-flex; align-items:center; gap:8px; color:#33453b;
+    margin-bottom:26px;
+  }
+  .back-link svg{width:14px; height:14px;}
+  .back-link:hover{color:var(--ink);}
+  .article-header .tag{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--pink);
+  }
+  .article-header h1{
+    font-size:clamp(2rem,4.6vw,3.2rem);
+    line-height:1.1;
+    margin-top:16px;
+    max-width:22ch;
+  }
+  .article-header .dek{
+    font-size:18px;
+    color:#33453b;
+    margin-top:20px;
+    max-width:56ch;
+    line-height:1.6;
+  }
+  .byline{
+    display:flex; align-items:center; gap:14px;
+    margin-top:34px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+  }
+  .byline-avatar{
+    width:38px; height:38px; border-radius:50%;
+    background:var(--forest);
+    color:var(--paper);
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--display); font-weight:700; font-size:14px;
+    flex-shrink:0;
+  }
+  .byline-text{font-family:var(--mono); font-size:12px; letter-spacing:.02em; color:#33453b; line-height:1.5;}
+  .byline-text strong{color:var(--ink); font-weight:700; display:block; font-size:13px; margin-bottom:2px;}
+
+  /* ---------- smooth entrance ---------- */
+  .article-header .back-link,
+  .article-header .tag,
+  .article-header h1,
+  .article-header .dek,
+  .article-header .byline{
+    opacity:0;
+    transform:translateY(14px);
+  }
+  body.loaded .article-header .back-link{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .05s forwards; }
+  body.loaded .article-header .tag{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .12s forwards; }
+  body.loaded .article-header h1{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .18s forwards; }
+  body.loaded .article-header .dek{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .26s forwards; }
+  body.loaded .article-header .byline{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .34s forwards; }
+  @keyframes header-in{
+    to{ opacity:1; transform:translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .article-header .back-link, .article-header .tag, .article-header h1, .article-header .dek, .article-header .byline{
+      animation:none !important; opacity:1; transform:none;
+    }
+  }
+
+  /* ---------- ARTICLE BODY ---------- */
+  .article-body{
+    max-width:var(--article-w);
+    margin:0 auto;
+    padding:56px 0 20px;
+  }
+  .article-body p{
+    font-size:17px;
+    line-height:1.75;
+    color:#1c2921;
+    margin-bottom:24px;
+  }
+  .article-body p:first-of-type{
+    font-size:19px;
+    color:var(--ink);
+  }
+  .article-body h2{
+    font-size:clamp(1.4rem,3vw,1.9rem);
+    line-height:1.25;
+    margin:52px 0 20px;
+  }
+  .article-body h3{
+    font-size:1.2rem;
+    line-height:1.3;
+    margin:38px 0 14px;
+  }
+  .article-body ul, .article-body ol{
+    margin:0 0 24px 22px;
+    font-size:17px;
+    line-height:1.75;
+    color:#1c2921;
+  }
+  .article-body li{margin-bottom:8px;}
+  .article-body figure{margin:40px 0;}
+  .article-body figure img{width:100%; border:1px solid var(--line-strong);}
+  .article-body figcaption{
+    font-family:var(--mono);
+    font-size:12px;
+    color:#5b6a5f;
+    margin-top:10px;
+    line-height:1.5;
+  }
+  blockquote{
+    margin:40px 0;
+    padding:4px 0 4px 26px;
+    border-left:2px solid var(--pink);
+    font-family:var(--display);
+    font-style:italic;
+    font-weight:500;
+    font-size:1.3rem;
+    line-height:1.45;
+    color:var(--ink);
+  }
+  .article-body strong{font-weight:700;}
+  .article-body a.inline-link{
+    text-decoration:underline;
+    text-decoration-color:var(--line-strong);
+    text-underline-offset:3px;
+    transition:text-decoration-color .25s ease;
+  }
+  .article-body a.inline-link:hover{text-decoration-color:var(--ink);}
+
+  .share-row{
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;
+    max-width:var(--article-w); margin:0 auto; padding:36px 0 60px; border-bottom:1px solid var(--line);
+  }
+  .tag-pill{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.06em;
+    border:1px solid var(--line-strong); padding:7px 14px;
+  }
+
+  /* ---------- REFERENCES ---------- */
+  .references{
+    max-width:var(--article-w);
+    margin:0 auto;
+    padding:56px 0 90px;
+  }
+  .references h2{
+    font-size:1.15rem;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    margin-bottom:26px;
+  }
+  .references ol{
+    list-style:none;
+    counter-reset:refs;
+    font-family:var(--body);
+    font-size:14px;
+    line-height:1.7;
+    color:#33453b;
+  }
+  .references li{
+    counter-increment:refs;
+    display:flex;
+    gap:14px;
+    padding:14px 0;
+    border-top:1px solid var(--line);
+  }
+  .references li:first-child{border-top:1px solid var(--line-strong);}
+  .references li::before{
+    content:counter(refs);
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--pink);
+    flex-shrink:0;
+    padding-top:1px;
+  }
+  .references li a{
+    text-decoration:underline;
+    text-decoration-color:var(--line-strong);
+    text-underline-offset:3px;
+    word-break:break-word;
+  }
+  .references li a:hover{text-decoration-color:var(--ink);}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--forest-deep); color:var(--paper); padding:70px 0 28px;}
+  .foot-top{display:flex; justify-content:center; gap:30px; flex-wrap:wrap; padding-bottom:50px; border-bottom:1px solid rgba(246,244,236,.15);}
+  .foot-cta{display:flex; flex-direction:column; gap:16px; align-items:center; text-align:center;}
+  .foot-links{font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.06em; display:flex; justify-content:center; gap:22px; flex-wrap:wrap;}
+  .foot-bottom{display:flex; justify-content:space-between; padding-top:24px; font-family:var(--mono); font-size:11px; color:#a9b3ab; flex-wrap:wrap; gap:10px;}
+
+  /* ---------- RESPONSIVE: tablet / iPad ---------- */
+  html{-webkit-text-size-adjust:100%; text-size-adjust:100%;}
+  .article-body p, .article-body li, .references li{overflow-wrap:break-word;}
+  .nav-burger{position:relative;}
+  .nav-burger::after{content:"";position:absolute; inset:-14px;} /* bigger tap area */
+  .mobile-nav a{padding:6px 0;}
+
+  @media (max-width:1024px){
+    .wrap{padding:0 40px;}
+    nav{padding:16px 32px;}
+    .article-header{padding:128px 0 44px;}
+    .article-header h1{max-width:none;}
+    .article-body, .share-row, .references{max-width:680px;}
+  }
+
+  /* ---------- RESPONSIVE: phones ---------- */
+  @media (max-width:720px){
+    .wrap{padding:0 20px;}
+    nav{padding:14px 20px; padding-top:max(14px, env(safe-area-inset-top));}
+    .mobile-nav{padding:84px 24px 28px;}
+    .article-header{padding:100px 0 32px;}
+    .back-link{margin-bottom:20px;}
+    .article-header h1{font-size:clamp(1.75rem,7.4vw,2.3rem); line-height:1.15; margin-top:12px;}
+    .article-header .dek{font-size:16px; line-height:1.6; margin-top:16px;}
+    .byline{margin-top:26px; padding-top:20px;}
+
+    .article-body{padding:34px 0 8px;}
+    .article-body p{font-size:16.5px; line-height:1.7; margin-bottom:20px;}
+    .article-body p:first-of-type{font-size:17.5px;}
+    .article-body h2{margin:38px 0 14px;}
+    .article-body h3{margin:30px 0 12px;}
+    .article-body ul, .article-body ol{font-size:16.5px; margin-left:20px;}
+    blockquote{margin:28px 0; padding-left:18px; font-size:1.12rem; line-height:1.45;}
+
+    .share-row{flex-direction:column; align-items:flex-start; padding:26px 0 40px;}
+    .share-row .btn{width:100%; justify-content:center;}
+    .btn{min-height:46px;}
+
+    .references{padding:36px 0 60px;}
+    .references h2{font-size:1.05rem; margin-bottom:20px;}
+    .references li{font-size:13.5px; gap:12px; padding:13px 0; line-height:1.65;}
+
+    footer{padding:52px 0 calc(24px + env(safe-area-inset-bottom));}
+    .foot-top{padding-bottom:36px;}
+    .foot-cta .btn{width:100%; justify-content:center;}
+    .foot-links{gap:14px 20px;}
+    .foot-bottom{flex-direction:column; align-items:center; text-align:center; gap:8px;}
+  }
+
+  @media (max-width:380px){
+    .wrap{padding:0 16px;}
+    .article-body p{font-size:16px;}
+    .article-body p:first-of-type{font-size:17px;}
+  }
+
+  /* landscape phones: don't let the dropdown menu overflow */
+  @media (max-height:480px) and (max-width:900px){
+    .mobile-nav{padding-top:70px; gap:10px; overflow-y:auto; max-height:100vh;}
+  }
+
+  /* ---------- READABILITY & DEVICE POLISH ---------- */
+  .article-body p, .article-body li, .article-header .dek{text-wrap:pretty;}
+  .article-header h1, .article-body h2, .article-body h3, blockquote{text-wrap:balance;}
+  nav.scrolled{backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);}
+  a, button{-webkit-tap-highlight-color:rgba(31,77,58,.12);}
+  .references li a{overflow-wrap:anywhere;}
+  .references li::before{min-width:1.6em;}
+  .byline{flex-wrap:wrap;}
+
+  /* iPad / tablets */
+  @media (min-width:721px) and (max-width:1024px){
+    .article-body p, .article-body ul, .article-body ol{font-size:17.5px; line-height:1.75;}
+    .article-body p:first-of-type{font-size:19px;}
+    .article-body h2{margin-top:48px;}
+    .references li{font-size:14.5px;}
+  }
+
+  /* phones */
+  @media (max-width:720px){
+    .byline-text{font-size:12.5px;}
+    .tag-pill{font-size:10.5px;}
+    .mobile-nav{max-height:100vh; max-height:100dvh; overflow-y:auto;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    body{transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- in-text citation markers ---------- */
+  .article-body sup.cite{font-family:var(--mono); font-size:.68em; line-height:0; margin-left:2px; white-space:nowrap;}
+  .article-body sup.cite a{color:var(--pink); text-decoration:none; padding:0 1px;}
+  .article-body sup.cite a:hover{text-decoration:underline;}
+  .references li{scroll-margin-top:100px;}
+  .references li:target{background:rgba(198,255,107,.28);}
+
+  .article-body ul li strong{font-weight:700;}
+
+  /* ---------- research-article additions ---------- */
+  .abstract{background:var(--paper-dim); border-left:3px solid var(--forest); padding:22px 26px; margin:0 0 32px;}
+  .abstract h2{margin:0 0 12px !important; font-size:1.05rem !important; text-transform:uppercase; letter-spacing:.04em;}
+  .article-body .abstract p{font-size:15.5px; line-height:1.7; margin-bottom:0;}
+  .article-body .abstract p:first-of-type{font-size:15.5px;}
+  .keywords{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 36px; align-items:center;}
+  .keywords .k-label{font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:#5b6a5f; margin-right:4px;}
+  .table-wrap{margin:8px 0 12px; overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid var(--line-strong);}
+  .article-body table{width:100%; border-collapse:collapse; font-family:var(--body); font-size:14px; line-height:1.45; min-width:420px;}
+  .article-body th, .article-body td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top;}
+  .article-body th{font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.05em; background:var(--forest); color:var(--paper); font-weight:400; border-bottom:none;}
+  .article-body td.num, .article-body th.num{text-align:right; white-space:nowrap;}
+  .article-body tr.total td{font-weight:700; background:var(--paper-dim);}
+  .article-body td.pool{font-family:var(--mono); font-size:11.5px; color:var(--forest); text-transform:uppercase; letter-spacing:.03em;}
+  .tcap{font-family:var(--mono); font-size:12px; color:#5b6a5f; margin:0 0 30px !important; line-height:1.5 !important;}
+  .article-body .tcap{font-size:12px; color:#5b6a5f;}
+  .article-body h3.tt{font-size:1.05rem; margin:34px 0 10px;}
+  .author-box{border-top:1px solid var(--line-strong); margin-top:48px; padding-top:28px;}
+  .author-box h2{font-size:1.05rem !important; text-transform:uppercase; letter-spacing:.04em; margin:0 0 14px !important;}
+  .article-body .author-box p{font-size:15.5px; line-height:1.7; color:#33453b;}
+  .article-body .author-box p:first-of-type{font-size:15.5px; color:#33453b;}
+  .article-body sup.cite{font-family:var(--mono); font-size:.68em; line-height:0; margin-left:2px; white-space:nowrap;}
+  .article-body sup.cite a{color:var(--pink); text-decoration:none; padding:0 1px;}
+  .article-body sup.cite a:hover{text-decoration:underline;}
+  .references li{scroll-margin-top:100px;}
+  .references li:target{background:rgba(198,255,107,.28);}
+  .article-body ul li strong{font-weight:700;}
+  /* justified text */
+  .article-body p, .article-body li{text-align:justify; text-justify:inter-word; -webkit-hyphens:none; hyphens:none;}
+  .article-body blockquote, .article-body .tcap{text-align:left;}
+  .article-body h2{font-weight:700;}
+  @media (max-width:720px){ .abstract{padding:18px 18px;} .article-body table{font-size:13px;} .article-body th,.article-body td{padding:8px 9px;} }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+{
+  "@type": "Article",
+  "@id": "https://econforyouth.com/articles/equal-quality-healthcare-in-pakistan#article",
+  "headline": "Equal-Quality Healthcare in Pakistan",
+  "description": "An exploratory survey of 115 respondents, mostly students, on whether quality healthcare in Pakistan should be a right or depend on ability to pay. An Econ For Youth article by Rana Muhammad Umar Shahid.",
+  "author": { "@type": "Person", "name": "Rana Muhammad Umar Shahid" },
+  "publisher": { "@type": "NGO", "name": "Econ For Youth", "url": "https://econforyouth.com/" },
+  "mainEntityOfPage": "https://econforyouth.com/articles/equal-quality-healthcare-in-pakistan",
+  "datePublished": "2026-12-12",
+  "inLanguage": "en"
+},
+{
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://econforyouth.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://econforyouth.com/articles" },
+      { "@type": "ListItem", "position": 3, "name": "Equal-Quality Healthcare in Pakistan", "item": "https://econforyouth.com/articles/equal-quality-healthcare-in-pakistan" }
+  ]
+}
+]
+}
+</script></head>
+<body>
+
+<nav id="nav">
+  <a class="nav-logo" href="https://econforyouth.com/">
+    <svg class="nav-globe" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.4">
+      <circle cx="50" cy="50" r="42"/>
+      <ellipse cx="50" cy="50" rx="18" ry="42"/>
+      <ellipse cx="50" cy="50" rx="42" ry="18"/>
+      <path d="M8,50 A42,42 0 0,1 92,50" />
+      <path d="M14,32 A42,42 0 0,1 86,32" />
+      <path d="M14,68 A42,42 0 0,1 86,68" />
+    </svg>
+    Econ For Youth
+  </a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="https://econforyouth.com/#about">About</a>
+      <a href="https://econforyouth.com/#mission">Mission</a>
+      <a href="https://econforyouth.com/articles" class="current">Articles</a>
+    </div>
+    <a href="https://econforyouth.com/opportunities/volunteer" class="nav-cta">Join Our Team</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="https://econforyouth.com/#about">About</a>
+  <a href="https://econforyouth.com/#mission">Mission</a>
+  <a href="https://econforyouth.com/articles">Articles</a>
+  <a href="https://econforyouth.com/opportunities/volunteer">Join Our Team</a>
+</div>
+
+<!-- ================= ARTICLE HEADER ================= -->
+<header class="article-header">
+  <div class="wrap">
+    <div class="inner">
+      <a class="back-link" href="https://econforyouth.com/articles">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Articles
+      </a>
+      <div class="tag">Society</div>
+      <h1>Equal-Quality Healthcare in Pakistan</h1>
+      <p class="dek">An exploratory survey on whether financial status should determine the quality of healthcare people receive.</p>
+      <div class="byline">
+        <div class="byline-avatar">RS</div>
+        <div class="byline-text">
+          <strong>Rana Muhammad Umar Shahid</strong>
+          Published <time datetime="2026-12-12">December 12, 2026</time> · 14 min read
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= ARTICLE BODY ================= -->
+  <article class="article-body">
+    <blockquote>Illness does not discriminate by your bank account, but the costs of medical care in Pakistan largely do.</blockquote>
+
+    <div class="abstract">
+      <h2>Abstract</h2>
+      <p>Access to quality health care in Pakistan is still very much stratified by socio-economic status, and very little is known about how people themselves perceive the link between their financial standing and the standard of care they receive. We set out to investigate this using a cross-sectional online survey of 115 respondents (predominantly students) collected via convenience and snowball sampling in November 2026. We wanted to find out whether people saw quality health care as a basic right or as a privilege contingent on one’s financial status. The results showed that 79.1% (n=91) believed that access to equal-quality health care should be a basic right for all based on medical need rather than ability to pay. Meanwhile, 13.9% (n=16) preferred a hybrid model in which the essential elements of health care were provided through the public system and the remainder were available through a market-based premium system. The smallest proportion of people, 7.0% (n=8), wanted a fully market-based system. There were some small differences in opinion across age, employment status, source of income and between the semi-urban and major urban areas, but overall, there was strong support for the idea that quality care should be a right for all. Given the small size, non-random and student-dominated nature of the sample, the findings are exploratory and point to the need for larger, more representative studies to examine the extent to which public expectations are matched by the actual capacity of local health facilities to deliver.</p>
+    </div>
+    <div class="keywords"><span class="k-label">Keywords</span>
+      <span class="tag-pill">Healthcare equity</span><span class="tag-pill">Quality healthcare</span><span class="tag-pill">Out-of-pocket expenditure</span><span class="tag-pill">Health policy</span><span class="tag-pill">Pakistan</span>
+    </div>
+
+    <h2>Introduction</h2>
+
+    <p>Illness does not discriminate by your bank account, but the costs of medical care in Pakistan largely do. From something as common as catching a cold to something as serious as getting diagnosed with a life-threatening condition, people require medical care throughout their lives. Quality healthcare is clinically safe, timely, effective, equitable, efficient, people-centered, and accessible. Medical support can only be classified as quality healthcare if the intended outcomes, such as better medical services and care experience for the general public, are fully met.<sup class="cite"><a href="#ref-1" aria-label="Reference 1">[1]</a></sup></p>
+
+    <p>Despite its vital importance, the provision of standard medical care remains highly unequal among Pakistan’s different social and economic groups. While the elite can afford costly treatments, expensive medication, and private hospitals, a vast majority of financially challenged people suffer health losses primarily because of inaccessible quality healthcare services.<sup class="cite"><a href="#ref-2" aria-label="Reference 2">[2]</a></sup> Out-of-pocket (OOP) payment remains a prominent financing mechanism for healthcare across Pakistan.<sup class="cite"><a href="#ref-3" aria-label="Reference 3">[3]</a></sup></p>
+
+    <p>The central debate of this article concerns whether healthcare should be a basic right, equal in terms of quality for every citizen. Many would favor this idea alongside equitable provision of such healthcare services, while some people might agree that life-saving medical facilities are a fundamental right but premium health products should be contingent on one’s financial status. Others might think that quality medical support should only be accessed through financial means or that governments aren’t responsible for providing these services.</p>
+
+    <p>This topic is important to discuss because it greatly affects an average Pakistani household both medically and monetarily. This article is based on a local small-scale quantitative online survey with 115 respondents. While various studies have explored the provision of equitable healthcare in Pakistan, this article aims to explore the perspectives of a subset of Pakistan’s educated cohort, predominantly students, regarding individual financial circumstances and class disparities influencing the provision of quality healthcare.</p>
+
+    <h2>Methodology</h2>
+
+    <p>The study used a quantitative cross-sectional descriptive design. The vast majority of respondents were students, followed by a smaller number of professionals, unemployed graduates, and unclassified individuals. The sample size consisted of 115 respondents. This was a feasibility-based sample size. The intended population was students. The survey was circulated through convenience sampling and snowball sampling methods.</p>
+
+    <p>The survey questionnaire had 9 sections. The first section was mandatory and used open-ended demographic questions to record the age, gender, current status (Student/Professional/Unemployed) and educational levels (for students; such as Secondary School, College/Intermediate, Undergraduate and Postgraduate categories) of the respondents. The second question was optional and recorded the brief introduction of the respondents such as their geographic location. The third section collected their socioeconomic background (their financial support status). Sections 4–8 were multiple-choice questions regarding behavioral, gender-related, family-related, and healthcare-related economics. The last section was optional, and it collected the feedback.</p>
+
+    <p>This article examines responses to the healthcare-related economics question and their association with the demographics and the financial circumstances of the respondents only. The question stated:</p>
+
+    <blockquote>“Should the quality of healthcare be dependent on one’s financial status?”</blockquote>
+
+    <p>The options were:</p>
+
+    <ul>
+      <li><strong>A Basic Right,</strong> as healthcare has nothing to do with wealth and every citizen is entitled to the same quality of medical assistance.</li>
+      <li><strong>An Earned Treatment,</strong> as quality healthcare is a privilege which should be contingent on one’s financial status.</li>
+      <li><strong>No State Responsibility,</strong> as we have conditioned ourselves to believe in the state taking care of us although our economy is not in a position to do so.</li>
+      <li><strong>A Hybrid,</strong> as basic life-saving healthcare should be equal for all but luxury healthcare should remain a market-based privilege.</li>
+    </ul>
+
+    <p>The survey was designed and distributed as a Google Form. Data were collected between the 7th and 15th of November 2026. The participation of respondents was voluntary and completely anonymous. Duplicate responses were manually discarded. The survey went through informal pre-testing before its final distribution.</p>
+
+    <p>The demographic profile was manually compiled, discarding any names and personal information entered by respondents, ensuring anonymity, and keeping their respondent reference numbers intact. Open-ended demographic answers were manually sorted into standard categories such as age brackets, gender, current status, educational levels, geographic regions, and public or private institutions before analysis. Related survey choices were grouped into broader pooled categories (for example, combining Earned Treatment and No State Responsibility under Market-based healthcare) to make subgroup comparisons clearer. The survey responses were downloaded from Google Forms as a CSV file and cleaned in Microsoft Excel. Ethical and privacy standards were upheld at this stage as well. Data were analyzed using descriptive statistics, reporting counts (n) and percentages (%) for the full sample (N = 115) and across demographic and financial subgroups. Python scripts were used to organize the cleaned dataset and build the cross-tabulation tables, and all final numbers were double-checked manually against the original Google Forms records to confirm accuracy.</p>
+
+    <p>The study has been reported using the CROSS checklist for surveys.</p>
+
+    <h2>Results</h2>
+
+    <p>The healthcare options as chosen by the respondents were in the following percentages.</p>
+
+    <div class="table-wrap"><table><thead><tr><th>Healthcare opinion</th><th class="num">Count (n)</th><th class="num">Percentage (%)</th></tr></thead><tbody><tr><td>Basic Right</td><td class="num">91</td><td class="num">79.1%</td></tr><tr><td>Earned Treatment</td><td class="num">5</td><td class="num">4.3%</td></tr><tr><td>No State Responsibility</td><td class="num">3</td><td class="num">2.6%</td></tr><tr><td>Hybrid Model</td><td class="num">16</td><td class="num">13.9%</td></tr><tr class="total"><td>Total</td><td class="num">115</td><td class="num">100%</td></tr></tbody></table></div>
+
+    <blockquote>Nearly four in five respondents said the quality of healthcare should not depend on what a person can afford.</blockquote>
+
+    <p>The healthcare options have been pooled into 3 categories based on the commonality between the options in the following way.</p>
+
+    <div class="table-wrap"><table><thead><tr><th>Pooled category</th><th>Healthcare options</th></tr></thead><tbody><tr><td>Equal-quality Healthcare</td><td>A Basic Right</td></tr><tr><td>Market-based Healthcare</td><td>Earned Treatment<br>No State Responsibility</td></tr><tr><td>Hybrid Model</td><td>Hybrid Model</td></tr></tbody></table></div>
+
+    <p>Option A, A Basic Right, speaks for equal-quality healthcare regardless of one’s class or financial status. Option B, Earned Treatment, identifies meritocracy and consumer choice, and Option C, No State Responsibility, identifies free-market efficiency and the macroeconomic reality of Pakistan as the reasons; both advocate for market-based healthcare. The third category is the Hybrid Model.</p>
+
+    <h3>Opinions cross-referenced with the demographic profile</h3>
+
+    <p>In the following tables, the healthcare opinions and the pooled categories have been cross-referenced with the percentages from the demographic profile of the respondents for each demographic question.</p>
+
+    <h3 class="tt">Opinions by age</h3>
+    <div class="table-wrap"><table><thead><tr><th>Pooled category</th><th>Healthcare opinion</th><th class="num">Underage 14–17 (n=51)</th><th class="num">Adults 18–20 (n=32)</th><th class="num">Adults 21–24 (n=17)</th><th class="num">Adults 25–30 (n=13)</th><th class="num">Age missing (n=2)</th></tr></thead><tbody><tr><td class="pool">Equal-quality</td><td>A Basic Right</td><td class="num">88.2%</td><td class="num">68.8%</td><td class="num">64.7%</td><td class="num">100%</td><td class="num">0%</td></tr><tr><td class="pool">Market-based</td><td>Earned Treatment</td><td class="num">2.0%</td><td class="num">3.1%</td><td class="num">17.6%</td><td class="num">0%</td><td class="num">0%</td></tr><tr><td class="pool">Market-based</td><td>No State Responsibility</td><td class="num">0%</td><td class="num">6.2%</td><td class="num">5.9%</td><td class="num">0%</td><td class="num">0%</td></tr><tr><td class="pool">Hybrid</td><td>Hybrid Model</td><td class="num">9.8%</td><td class="num">21.9%</td><td class="num">11.8%</td><td class="num">0%</td><td class="num">100%</td></tr></tbody></table></div>
+    <p class="tcap">Total (N) who reported their age: N=113.</p>
+
+    <h3 class="tt">Opinions by gender</h3>
+    <div class="table-wrap"><table><thead><tr><th>Pooled category</th><th>Healthcare opinion</th><th class="num">Male (n=51)</th><th class="num">Female (n=55)</th><th class="num">Not classified (n=9)</th></tr></thead><tbody><tr><td class="pool">Equal-quality</td><td>A Basic Right</td><td class="num">76.5%</td><td class="num">83.6%</td><td class="num">66.7%</td></tr><tr><td class="pool">Market-based</td><td>Earned Treatment</td><td class="num">3.9%</td><td class="num">5.5%</td><td class="num">0%</td></tr><tr><td class="pool">Market-based</td><td>No State Responsibility</td><td class="num">2.0%</td><td class="num">1.8%</td><td class="num">11.1%</td></tr><tr><td class="pool">Hybrid</td><td>Hybrid Model</td><td class="num">17.6%</td><td class="num">9.1%</td><td class="num">22.2%</td></tr></tbody></table></div>
+    <p class="tcap">Total (N) who reported their gender: N=106.</p>
+
+    <h3 class="tt">Opinions by current status</h3>
+    <div class="table-wrap"><table><thead><tr><th>Pooled category</th><th>Healthcare opinion</th><th class="num">Students (n=87)</th><th class="num">Professionals (n=8)</th><th class="num">Unemployed (n=8)</th><th class="num">Unclassified (n=12)</th></tr></thead><tbody><tr><td class="pool">Equal-quality</td><td>A Basic Right</td><td class="num">85.1%</td><td class="num">75.0%</td><td class="num">50.0%</td><td class="num">58.3%</td></tr><tr><td class="pool">Market-based</td><td>Earned Treatment</td><td class="num">3.4%</td><td class="num">0.0%</td><td class="num">25.0%</td><td class="num">0%</td></tr><tr><td class="pool">Market-based</td><td>No State Responsibility</td><td class="num">1.1%</td><td class="num">0.0%</td><td class="num">12.5%</td><td class="num">8.3%</td></tr><tr><td class="pool">Hybrid</td><td>Hybrid Model</td><td class="num">10.3%</td><td class="num">25.0%</td><td class="num">12.5%</td><td class="num">33.3%</td></tr></tbody></table></div>
+    <p class="tcap">Total (N) who reported their current status: N=103.</p>
+
+    <h3 class="tt">Opinions by geographic classification</h3>
+    <div class="table-wrap"><table><thead><tr><th>Pooled geographic category</th><th>City / location</th><th class="num">Mentions</th></tr></thead><tbody><tr><td>Resource-Constrained Semi-Urban Setting</td><td>Arifwala</td><td class="num">15</td></tr><tr><td></td><td>Okara</td><td class="num">8</td></tr><tr><td>High-Resource Urban Centers</td><td>Lahore</td><td class="num">3</td></tr><tr><td></td><td>Faisalabad</td><td class="num">2</td></tr><tr><td></td><td>Sialkot</td><td class="num">3</td></tr><tr><td></td><td>Sahiwal</td><td class="num">2</td></tr><tr><td></td><td>Wah Cantt</td><td class="num">1</td></tr></tbody></table></div>
+    <p class="tcap">Semi-urban total N=23; urban centers total N=11.</p>
+
+    <p>The cities Arifwala and Okara have been stratified as a Resource-Constrained Semi-Urban setting in accordance with the secondary-level healthcare services provided in DHQ, Okara and THQ, Arifwala. On the other hand, Lahore, Wah Cantt, Faisalabad, Sialkot and Sahiwal have been classified as High-Resource Urban Centers because tertiary healthcare centers such as teaching hospitals have been restricted to major metropolitan and commercial hubs of Pakistan only.<sup class="cite"><a href="#ref-4" aria-label="Reference 4">[4]</a></sup></p>
+
+    <div class="table-wrap"><table><thead><tr><th>Pooled category</th><th>Healthcare opinion</th><th class="num">Resource-Constrained Semi-Urban</th><th class="num">High-Resource Urban Centers</th></tr></thead><tbody><tr><td class="pool">Equal-quality</td><td>A Basic Right</td><td class="num">73.9%</td><td class="num">63.6%</td></tr><tr><td class="pool">Market-based</td><td>Earned Treatment</td><td class="num">4.4%</td><td class="num">27.3%</td></tr><tr><td class="pool">Market-based</td><td>No State Responsibility</td><td class="num">4.4%</td><td class="num">0%</td></tr><tr><td class="pool">Hybrid</td><td>Hybrid Model</td><td class="num">17.4%</td><td class="num">9.1%</td></tr></tbody></table></div>
+    <p class="tcap">Total (N) who reported their geographic location: N=34 unique respondents.</p>
+
+    <h3>Opinions cross-referenced with socio-economic background</h3>
+    <div class="table-wrap"><table><thead><tr><th>Pooled category</th><th>Healthcare opinion</th><th class="num">Financially dependent (n=98)</th><th class="num">Partially or fully independent (n=17)</th></tr></thead><tbody><tr><td class="pool">Equal-quality</td><td>A Basic Right</td><td class="num">79.6%</td><td class="num">76.5%</td></tr><tr><td class="pool">Market-based</td><td>Earned Treatment</td><td class="num">5.1%</td><td class="num">0%</td></tr><tr><td class="pool">Market-based</td><td>No State Responsibility</td><td class="num">3.1%</td><td class="num">0%</td></tr><tr><td class="pool">Hybrid</td><td>Hybrid Model</td><td class="num">12.2%</td><td class="num">23.5%</td></tr></tbody></table></div>
+    <p class="tcap">Total (N) who reported their socio-economic background: N=115.</p>
+
+    <p>The following provides a breakdown of the financial support status of the respondents.</p>
+
+    <div class="table-wrap"><table><thead><tr><th>Pooled financial support category</th><th>Financial support status</th><th class="num">Count (n)</th><th class="num">Percentage</th></tr></thead><tbody><tr><td>Financially Dependent</td><td>Family takes care of it</td><td class="num">98</td><td class="num">85.2%</td></tr><tr><td>Fully or Partially Independent</td><td>Part-time work</td><td class="num">7</td><td class="num">6.1%</td></tr><tr><td></td><td>Scholarship</td><td class="num">5</td><td class="num">4.3%</td></tr><tr><td></td><td>Others</td><td class="num">5</td><td class="num">4.3%</td></tr><tr class="total"><td>Total</td><td></td><td class="num">115</td><td class="num">100%</td></tr></tbody></table></div>
+
+    <p>Individual healthcare opinions were also cross-referenced with the financial support status of the respondents. The first option has been kept as it is, while the rest of the options have been pooled into a single “Partially or Fully Independent” category because of the stark contrast between their greater exposure to socio-economic circumstances and the statistical data.</p>
+
+    <h2>Discussion</h2>
+
+    <p>The vast majority (91 of 115; 79.1%) thought people should have access to equal-quality healthcare irrespective of their financial circumstances. The remaining 24 (20.9%) were of a hybrid/market type, and their views are different from one another, as we’ll discuss below. There will always be a need to tailor healthcare to the individual patient, but the baseline standard of safety, effectiveness and quality should not be contingent on what they can afford. That is precisely what Narayanan et al.<sup class="cite"><a href="#ref-1" aria-label="Reference 1">[1]</a></sup> define as quality healthcare and is exactly the position of the WHO that quality care should be provided without any discrimination on the grounds of socioeconomic status.<sup class="cite"><a href="#ref-5" aria-label="Reference 5">[5]</a></sup></p>
+
+    <p>This is consistent with human rights principles and Rawls’s notion of fair equality of opportunity. Extending Rawls, Norman Daniels argued that health care is unique in that good health is a prerequisite for a person to be able to participate in life.<sup class="cite"><a href="#ref-6" aria-label="Reference 6">[6]</a></sup> Poor health has a knock-on effect in terms of education, employment, family life and so on. To simply provide someone with a lower standard of care because they can’t pay is to perpetuate inequality. For the majority of respondents, therefore, need rather than capacity to pay should determine the level of care that a person receives.</p>
+
+    <blockquote>Need, rather than capacity to pay, should determine the level of care a person receives.</blockquote>
+
+    <p>16 respondents (13.9%) selected the Hybrid Model in which essential care is available to all and non-essential/high-end care remains market-based. The idea is to have a balance between the essential care needs of the population and the fiscal limits of the state. 8 respondents (7.0%) selected the market-based option. Earned Treatment (5/115; 4.3%) is the view that good healthcare should be earned, and No State Responsibility (3/115; 2.6%) is the view that the state simply can’t afford to provide the same quality of care to all. Both of these were grouped as market-based healthcare for the purposes of analysis, though they are based on very different assumptions about merit and state capacity.</p>
+
+    <p>Research into Pakistan’s health system provides some context. Alam et al.<sup class="cite"><a href="#ref-2" aria-label="Reference 2">[2]</a></sup> found that wealthier households were in a much better position to access a range of key components of maternal healthcare. Bashir et al.<sup class="cite"><a href="#ref-3" aria-label="Reference 3">[3]</a></sup> found that health spending was a major source of household financial stress and could lead to household impoverishment. Neither study looked at attitudes per se, but both point to the extent to which a household’s financial position can influence their experience of healthcare.</p>
+
+    <p>Support for Basic Right was highest in the 14–17 age group (88.2%), dropped to 68.8% in the 18–20 group and 64.7% in the 21–24 group, then jumped back to 100% in the 25–30 group. Within the middle groups, there were a few more who selected the Hybrid Model (21.9% in the 18–20 group) or Earned Treatment (17.6% in the 21–24 group). Some of that may be down to differences in life experience or financial responsibility, but those weren’t measured in the survey. The pattern is also quite uneven rather than a smooth trend, and the 25–30 group only had 13 respondents, so these results are very much exploratory. The gender differences were much smaller, with women slightly more in favor of the Basic Right (83.6% vs 76.5%) and men slightly more likely to go for the Hybrid Model (17.6% vs 9.1%).</p>
+
+    <p>Responses varied across current-status groups. Students were by far the most supportive of Basic Right (85.1%), followed by the professionals (75.0%) and the unemployed (50.0%), who also gave the most market-based answers (37.5% or 3 of 8). Discontent with your employment or with the government may well lead to a lack of confidence in the state’s ability to deliver the same standard of care, but that wasn’t something the survey asked about. With only 8 in each of those groups, it’s entirely possible that a couple of different answers in any one group would have a significant effect on the percentages. Students made up 87 of the 115, so their views have a huge bearing on the overall result.</p>
+
+    <p>The vast majority (98/115; 85.2%) used family as a source of income, while 17 of the respondents used part-time work, scholarships or other sources. Both groups were very much in favor of Basic Right (79.6% and 76.5% respectively), but the group who were independently or externally supported were almost twice as likely to select the Hybrid Model (23.5% vs 12.2%) and none of them selected a market-based option. It should be stressed that using family as a source of income doesn’t necessarily equate to being in a financially comfortable position, as families can still be in a very difficult position when it comes to meeting their health care costs. This is in line with the literature which describes how family and personal relationships are a source of financial support where formal welfare is minimal.<sup class="cite"><a href="#ref-7" aria-label="Reference 7">[7]</a></sup> The group that was independently supported was small and comprised a number of different types of support, so this should be interpreted with caution.</p>
+
+    <p>Household finances were in a similar situation. Basic Right support was high in both the group whose finances had been affected (77.9%) and the group whose finances had been relatively unaffected (82.8%), and the Hybrid Model actually got slightly more support from the group whose finances had been affected (15.1% v 10.3%). Those with material or security related expectations about their future economic position were significantly more likely to go for Basic Right (82.1% v 65.0%) and the non-material group were more likely to go for the Hybrid Model (25.0% v 15.1%). Again, this doesn’t suggest that financial circumstances in any way determine healthcare preferences, and the future economic categories combine quite a range of different open-ended answers.</p>
+
+    <p>Geographical differences were also quite small in number. The Arifwala (n=15) and Okara (n=8) respondents were predominantly Basic Right (73.9%) or Hybrid Model (17.4%), whereas the respondents from the larger cities (n=11) were more likely to have chosen Earned Treatment (27.3% vs 4.4%). With such small groups it’s difficult to know whether this is actually a real difference between the larger cities and the smaller towns. Local facilities may well still be a factor in the expectation of equal quality care. A government document on the redevelopment of THQ Hospital Arifwala noted that the work was still incomplete at the time of publication, with the emergency, ICU, CCU and diagnostic facilities being some of the areas identified for development.<sup class="cite"><a href="#ref-8" aria-label="Reference 8">[8]</a></sup> If basic facilities are in fact lacking locally then the distinction between “essential” and “additional” care may be less clear, and that could have an impact on the way a Hybrid Model would function in the smaller towns. The survey didn’t look at this and the document doesn’t tell us what facilities the hospital actually has.</p>
+
+    <h2>Limitations</h2>
+
+    <p>There were quite a few caveats. The sample was small (N=115) and was drawn via convenience and snowball sampling, and was predominantly made up of students, so it’s not representative of Pakistan as a whole. The questionnaire was online and self-administered, so the data reflects people’s beliefs rather than their actual experience of healthcare or their actual out-of-pocket expenditure. Some of the groups were under-represented (professionals, the unemployed, respondents from certain cities), so the percentages for those groups cannot be generalized. The cross-tabulations are purely descriptive and do not allow for any inference of causation. The survey was looking at people’s views on equal quality of care rather than the actual quality of care that they or their families had received. Future work would need to be done with a larger, more stratified sample from both urban and rural areas and would need to include an assessment of facility readiness in order to get a clearer picture of the extent to which economic position affects the quality of healthcare in Pakistan.</p>
+
+    <h2>Conclusion</h2>
+
+    <p>Overall, the respondents saw equal-quality healthcare as a right which should not be contingent on a person’s financial situation. A few preferred a hybrid model or were skeptical as to whether the state could actually deliver it, but the prevailing view in this group was very clear. That forms the basis for further discussion in Pakistan.</p>
+
+    <div class="author-box">
+      <h2>About the Author</h2>
+      <p>Rana Muhammad Umar Shahid is a first year FSc. Pre-Medical student from Arifwala, Pakistan. Furthermore, he serves as Deputy Lead for Econ for Youth, Pakistan. Umar designed sections 4 to 8 of the survey. Likewise, he took part in distribution of the survey, organizing the demographics profile and checking the data manually for respondent anonymity. His interest in examining equality in quality health-care stems from his awareness of the health-care situation within semi-urban areas such as Arifwala, and his interest in the close relation between health-care and the contemporary economic circumstances of Pakistan. This article thus combines these two aspects by evaluating public opinion on whether economic status should affect health care quality within Pakistan.</p>
+    </div>
+  </article>
+
+  <div class="share-row">
+    <span class="tag-pill">Health Policy</span>
+    <a class="btn solid" href="https://econforyouth.com/articles"><span>More articles</span></a>
+  </div>
+
+  <!-- ================= REFERENCES ================= -->
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><a href="https://doi.org/10.1093/intqhc/mzae063" target="_blank" rel="noopener">Narayanan, D. N., Awang, S., Agins, B., Mohd Ujang, I. R., Zulkifli, N. W., &amp; Hamidi, N. (2024). Giving meaning to quality of healthcare in Malaysia. <em>International Journal for Quality in Health Care, 36</em>(3), mzae063.</a></li>
+      <li id="ref-2">Alam, A. Y., Nishtar, S., Amjad, S., &amp; Bile, K. M. (2010). Impact of wealth status on health outcomes in Pakistan. <em>Eastern Mediterranean Health Journal, 16</em>(Suppl), S152-S158.</li>
+      <li id="ref-3"><a href="https://doi.org/10.1016/j.puhe.2021.06.006" target="_blank" rel="noopener">Bashir, S., Kishwar, S., &amp; Salman. (2021). Incidence and determinants of catastrophic health expenditures and impoverishment in Pakistan. <em>Public Health, 197,</em> 42-47.</a></li>
+      <li id="ref-4"><a href="https://peri.punjab.gov.pk/system/files/Chapter%206.1%20Health_0.pdf" target="_blank" rel="noopener">Punjab Economic Research Institute. (2017). Chapter 6.1: Health. In <em>Punjab Economic Report 2017.</em> Lahore.</a></li>
+      <li id="ref-5">World Health Organization. (2025). <em>Quality health services.</em></li>
+      <li id="ref-6"><a href="https://doi.org/10.1162/152651601300168834" target="_blank" rel="noopener">Daniels, N. (2001). Justice, health, and healthcare. <em>The American Journal of Bioethics, 1</em>(2), 2-16.</a></li>
+      <li id="ref-7">Wood, G. (2004). Informal security regimes: the strength of relationships. In I. Gough, G. Wood, A. Barrientos, P. Bevan, P. Davis, &amp; G. Room (Eds.), <em>Insecurity and Welfare Regimes in Asia, Africa and Latin America</em> (pp. 49-87). Cambridge University Press.</li>
+      <li id="ref-8"><a href="https://www.pmuhealth.gop.pk/wp-content/uploads/2023/09/Arifwala-smdp.pdf" target="_blank" rel="noopener">Primary &amp; Secondary Healthcare Department. (2022). <em>Balance Work of Revamping of THQ Hospital Arifwala</em> (Project Document PC-I). Lahore.</a></li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-cta">
+        <a href="https://ig.me/m/econforyouth" class="btn solid"><span>DM for collaborations</span></a>
+        <div class="foot-links">
+          <a href="https://econforyouth.com/#about">About</a>
+          <a href="https://econforyouth.com/#mission">Mission</a>
+          <a href="https://econforyouth.com/articles">Articles</a>
+          <a href="https://econforyouth.com/opportunities/volunteer">Volunteer</a>
+          <a href="https://instagram.com/econforyouth">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Econ For Youth — Student-Led Initiative</span>
+      <span>Exploring Economics Together Through Curiosity</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // reveal the page only once fonts are ready, so there's no visible font swap/glitch,
+  // and it triggers the header's entrance animation for a smooth open
+  function revealPage(){ document.body.classList.add('loaded'); }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(revealPage);
+    setTimeout(revealPage, 600); // safety fallback if fonts take too long
+  } else {
+    revealPage();
+  }
+
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  const navBurger = document.getElementById('navBurger');
+  const mobileNav = document.getElementById('mobileNav');
+  function closeMobileNav(){
+    navBurger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    navBurger.setAttribute('aria-expanded','false');
+  }
+  navBurger.addEventListener('click', () => {
+    const isOpen = navBurger.classList.toggle('open');
+    mobileNav.classList.toggle('open', isOpen);
+    navBurger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', closeMobileNav);
+  });
+
+  if (window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('mousemove', (e) => {
+        const r = btn.getBoundingClientRect();
+        const x = (e.clientX - r.left - r.width / 2) * 0.18;
+        const y = (e.clientY - r.top - r.height / 2) * 0.3;
+        btn.style.transform = `translate(${x}px, ${y}px)`;
+      });
+      btn.addEventListener('mouseleave', () => { btn.style.transform = 'translate(0,0)'; });
+    });
+  }
+</script>
+</body>
+</html>
