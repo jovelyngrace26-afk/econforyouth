@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Youth Fiscal Policy: Is Youth at a Crossroad of Exiting and Existing? | Econ For Youth</title>
+<meta name="description" content="A local pulse check of 115 Pakistani students on whether they plan to leave the country, build wealth at home, or break the cycle. An Econ For Youth article by Fawad Waheed.">
+<link rel="canonical" href="https://econforyouth.com/articles/youth-fiscal-policy-exiting-or-existing">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Fawad Waheed">
+<meta name="theme-color" content="#1f4d3a">
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="Econ For Youth">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://econforyouth.com/articles/youth-fiscal-policy-exiting-or-existing">
+<meta property="og:title" content="Youth Fiscal Policy: Is Youth at a Crossroad of Exiting and Existing? | Econ For Youth">
+<meta property="og:description" content="A local pulse check of 115 Pakistani students on whether they plan to leave the country, build wealth at home, or break the cycle. An Econ For Youth article by Fawad Waheed.">
+<meta property="og:image" content="https://econforyouth.com/assets/og-image.jpg">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Youth Fiscal Policy: Is Youth at a Crossroad of Exiting and Existing? | Econ For Youth">
+<meta name="twitter:description" content="A local pulse check of 115 Pakistani students on whether they plan to leave the country, build wealth at home, or break the cycle. An Econ For Youth article by Fawad Waheed.">
+<meta name="twitter:image" content="https://econforyouth.com/assets/og-image.jpg">
+
+<link rel="apple-touch-icon" sizes="180x180" href="https://econforyouth.com/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://econforyouth.com/icons/android-chrome-512x512.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://econforyouth.com/icons/android-chrome-192x192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Montserrat:ital,wght@0,100;0,400;0,500;0,600;0,700;1,500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101d16;
+    --paper:#f6f4ec;
+    --paper-dim:#ece8db;
+    --forest:#1f4d3a;
+    --forest-deep:#122b20;
+    --lime:#c6ff6b;
+    --pink:#ff5fa2;
+    --line: rgba(16,29,22,.16);
+    --line-strong: rgba(16,29,22,.4);
+    --display: 'Source Serif 4', Georgia, serif;
+    --body: 'Montserrat', sans-serif;
+    --mono: 'Space Mono', monospace;
+    --maxw: 1180px;
+    --article-w: 720px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.55;
+    overflow-x:hidden;
+    opacity:0;
+    transition:opacity .5s ease;
+  }
+  body.loaded{opacity:1;}
+  ::selection{background:#f6dbdf;color:var(--ink);}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    color:var(--ink);
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;background:var(--pink);border-radius:50%;display:inline-block;}
+
+  h1,h2,h3{font-family:var(--display); font-weight:600; letter-spacing:0; color:var(--ink);}
+
+  .btn{
+    font-family:var(--mono);
+    font-size:13px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    border:1.5px solid var(--ink);
+    padding:13px 22px;
+    background:transparent;
+    border-radius:999px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+    transition: color .35s ease, border-color .35s ease;
+  }
+  .btn::before{
+    content:"";
+    position:absolute; inset:0;
+    background:var(--ink);
+    transform:translateY(101%);
+    transition:transform .35s cubic-bezier(.6,0,.3,1);
+    z-index:0;
+  }
+  .btn span{position:relative; z-index:1; transition:color .35s ease;}
+  .btn:hover{color:var(--paper);}
+  .btn:hover::before{transform:translateY(0);}
+  .btn.solid{background:var(--ink); color:var(--paper);}
+  .btn.solid::before{background:var(--lime);}
+  .btn.solid:hover{color:var(--ink);}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed; top:0; left:0; right:0; z-index:150;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 28px;
+    transition:background .3s ease, border-color .3s ease;
+    border-bottom:1px solid transparent;
+  }
+  nav.scrolled{background:rgba(246,244,236,.86); backdrop-filter:blur(10px); border-color:var(--line);}
+  .nav-logo{
+    display:flex; align-items:center; gap:10px;
+    font-family:'Bricolage Grotesque', sans-serif; font-weight:700; font-size:17px;
+  }
+  .nav-globe{width:22px;height:22px;}
+  .nav-links{display:flex; gap:28px; font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em;}
+  .nav-links a{position:relative; padding-bottom:3px;}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1.5px;background:var(--forest);transition:width .3s ease;}
+  .nav-links a:hover::after{width:100%;}
+  .nav-links a.current::after{width:100%;}
+  @media (max-width:720px){ .nav-links{display:none;} }
+
+  .nav-right{display:flex; align-items:center; gap:28px;}
+  .nav-cta{
+    padding:8px 16px;
+    border:1.5px solid var(--ink);
+    border-radius:999px;
+    transition:background .3s ease, color .3s ease;
+    font-family:var(--mono);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    position:relative;
+  }
+  .nav-cta::after{ display:none; }
+  .nav-cta:hover{ background:var(--ink); color:var(--paper); }
+  @media (max-width:720px){ .nav-cta{display:none;} }
+
+  .nav-burger{
+    display:none;
+    flex-direction:column;
+    justify-content:space-between;
+    width:26px; height:18px;
+    background:none; border:none; padding:0; cursor:pointer;
+    z-index:110;
+  }
+  .nav-burger span{
+    display:block; width:100%; height:2px;
+    background:var(--ink);
+    border-radius:2px;
+    transition:transform .3s ease, opacity .3s ease;
+  }
+  .nav-burger.open span:nth-child(1){ transform:translateY(8px) rotate(45deg); }
+  .nav-burger.open span:nth-child(2){ opacity:0; }
+  .nav-burger.open span:nth-child(3){ transform:translateY(-8px) rotate(-45deg); }
+
+  .mobile-nav{
+    display:none;
+    position:fixed;
+    top:0; left:0; right:0;
+    background:var(--paper);
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    padding:88px 28px 28px;
+    height:auto;
+    transform:translateY(-100%);
+    transition:transform .4s cubic-bezier(.2,.7,.3,1);
+    z-index:105;
+    font-family:var(--mono);
+    font-size:15px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    border-bottom:1px solid var(--line-strong);
+    box-shadow:0 20px 40px -24px rgba(0,0,0,.3);
+  }
+  .mobile-nav.open{ transform:translateY(0); }
+
+  @media (max-width:720px){
+    .nav-burger{ display:flex; }
+    .mobile-nav{ display:flex; }
+  }
+
+  /* ---------- ARTICLE HEADER ---------- */
+  .article-header{
+    padding:150px 0 50px;
+    background: linear-gradient(356deg, rgba(246, 244, 236, 1) 0%, rgba(209, 255, 240, 0.77) 91%, rgba(246, 244, 236, 1) 100%);
+    border-bottom:1px solid var(--line-strong);
+  }
+  .article-header .inner{max-width:var(--article-w); margin:0 auto;}
+  .back-link{
+    font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase;
+    display:inline-flex; align-items:center; gap:8px; color:#33453b;
+    margin-bottom:26px;
+  }
+  .back-link svg{width:14px; height:14px;}
+  .back-link:hover{color:var(--ink);}
+  .article-header .tag{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--pink);
+  }
+  .article-header h1{
+    font-size:clamp(2rem,4.6vw,3.2rem);
+    line-height:1.1;
+    margin-top:16px;
+    max-width:22ch;
+  }
+  .article-header .dek{
+    font-size:18px;
+    color:#33453b;
+    margin-top:20px;
+    max-width:56ch;
+    line-height:1.6;
+  }
+  .byline{
+    display:flex; align-items:center; gap:14px;
+    margin-top:34px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+  }
+  .byline-avatar{
+    width:38px; height:38px; border-radius:50%;
+    background:var(--forest);
+    color:var(--paper);
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--display); font-weight:700; font-size:14px;
+    flex-shrink:0;
+  }
+  .byline-text{font-family:var(--mono); font-size:12px; letter-spacing:.02em; color:#33453b; line-height:1.5;}
+  .byline-text strong{color:var(--ink); font-weight:700; display:block; font-size:13px; margin-bottom:2px;}
+
+  /* ---------- smooth entrance ---------- */
+  .article-header .back-link,
+  .article-header .tag,
+  .article-header h1,
+  .article-header .dek,
+  .article-header .byline{
+    opacity:0;
+    transform:translateY(14px);
+  }
+  body.loaded .article-header .back-link{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .05s forwards; }
+  body.loaded .article-header .tag{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .12s forwards; }
+  body.loaded .article-header h1{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .18s forwards; }
+  body.loaded .article-header .dek{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .26s forwards; }
+  body.loaded .article-header .byline{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .34s forwards; }
+  @keyframes header-in{
+    to{ opacity:1; transform:translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .article-header .back-link, .article-header .tag, .article-header h1, .article-header .dek, .article-header .byline{
+      animation:none !important; opacity:1; transform:none;
+    }
+  }
+
+  /* ---------- ARTICLE BODY ---------- */
+  .article-body{
+    max-width:var(--article-w);
+    margin:0 auto;
+    padding:56px 0 20px;
+  }
+  .article-body p{
+    font-size:17px;
+    line-height:1.75;
+    color:#1c2921;
+    margin-bottom:24px;
+  }
+  .article-body p:first-of-type{
+    font-size:19px;
+    color:var(--ink);
+  }
+  .article-body h2{
+    font-size:clamp(1.4rem,3vw,1.9rem);
+    line-height:1.25;
+    margin:52px 0 20px;
+  }
+  .article-body h3{
+    font-size:1.2rem;
+    line-height:1.3;
+    margin:38px 0 14px;
+  }
+  .article-body ul, .article-body ol{
+    margin:0 0 24px 22px;
+    font-size:17px;
+    line-height:1.75;
+    color:#1c2921;
+  }
+  .article-body li{margin-bottom:8px;}
+  .article-body figure{margin:40px 0;}
+  .article-body figure img{width:100%; border:1px solid var(--line-strong);}
+  .article-body figcaption{
+    font-family:var(--mono);
+    font-size:12px;
+    color:#5b6a5f;
+    margin-top:10px;
+    line-height:1.5;
+  }
+  blockquote{
+    margin:40px 0;
+    padding:4px 0 4px 26px;
+    border-left:2px solid var(--pink);
+    font-family:var(--display);
+    font-style:italic;
+    font-weight:500;
+    font-size:1.3rem;
+    line-height:1.45;
+    color:var(--ink);
+  }
+  .article-body strong{font-weight:700;}
+  .article-body a.inline-link{
+    text-decoration:underline;
+    text-decoration-color:var(--line-strong);
+    text-underline-offset:3px;
+    transition:text-decoration-color .25s ease;
+  }
+  .article-body a.inline-link:hover{text-decoration-color:var(--ink);}
+
+  .share-row{
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;
+    max-width:var(--article-w); margin:0 auto; padding:36px 0 60px; border-bottom:1px solid var(--line);
+  }
+  .tag-pill{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.06em;
+    border:1px solid var(--line-strong); padding:7px 14px;
+  }
+
+  /* ---------- REFERENCES ---------- */
+  .references{
+    max-width:var(--article-w);
+    margin:0 auto;
+    padding:56px 0 90px;
+  }
+  .references h2{
+    font-size:1.15rem;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    margin-bottom:26px;
+  }
+  .references ol{
+    list-style:none;
+    counter-reset:refs;
+    font-family:var(--body);
+    font-size:14px;
+    line-height:1.7;
+    color:#33453b;
+  }
+  .references li{
+    counter-increment:refs;
+    display:flex;
+    gap:14px;
+    padding:14px 0;
+    border-top:1px solid var(--line);
+  }
+  .references li:first-child{border-top:1px solid var(--line-strong);}
+  .references li::before{
+    content:counter(refs);
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--pink);
+    flex-shrink:0;
+    padding-top:1px;
+  }
+  .references li a{
+    text-decoration:underline;
+    text-decoration-color:var(--line-strong);
+    text-underline-offset:3px;
+    word-break:break-word;
+  }
+  .references li a:hover{text-decoration-color:var(--ink);}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--forest-deep); color:var(--paper); padding:70px 0 28px;}
+  .foot-top{display:flex; justify-content:center; gap:30px; flex-wrap:wrap; padding-bottom:50px; border-bottom:1px solid rgba(246,244,236,.15);}
+  .foot-cta{display:flex; flex-direction:column; gap:16px; align-items:center; text-align:center;}
+  .foot-links{font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.06em; display:flex; justify-content:center; gap:22px; flex-wrap:wrap;}
+  .foot-bottom{display:flex; justify-content:space-between; padding-top:24px; font-family:var(--mono); font-size:11px; color:#a9b3ab; flex-wrap:wrap; gap:10px;}
+
+  /* ---------- RESPONSIVE: tablet / iPad ---------- */
+  html{-webkit-text-size-adjust:100%; text-size-adjust:100%;}
+  .article-body p, .article-body li, .references li{overflow-wrap:break-word;}
+  .nav-burger{position:relative;}
+  .nav-burger::after{content:"";position:absolute; inset:-14px;} /* bigger tap area */
+  .mobile-nav a{padding:6px 0;}
+
+  @media (max-width:1024px){
+    .wrap{padding:0 40px;}
+    nav{padding:16px 32px;}
+    .article-header{padding:128px 0 44px;}
+    .article-header h1{max-width:none;}
+    .article-body, .share-row, .references{max-width:680px;}
+  }
+
+  /* ---------- RESPONSIVE: phones ---------- */
+  @media (max-width:720px){
+    .wrap{padding:0 20px;}
+    nav{padding:14px 20px; padding-top:max(14px, env(safe-area-inset-top));}
+    .mobile-nav{padding:84px 24px 28px;}
+    .article-header{padding:100px 0 32px;}
+    .back-link{margin-bottom:20px;}
+    .article-header h1{font-size:clamp(1.75rem,7.4vw,2.3rem); line-height:1.15; margin-top:12px;}
+    .article-header .dek{font-size:16px; line-height:1.6; margin-top:16px;}
+    .byline{margin-top:26px; padding-top:20px;}
+
+    .article-body{padding:34px 0 8px;}
+    .article-body p{font-size:16.5px; line-height:1.7; margin-bottom:20px;}
+    .article-body p:first-of-type{font-size:17.5px;}
+    .article-body h2{margin:38px 0 14px;}
+    .article-body h3{margin:30px 0 12px;}
+    .article-body ul, .article-body ol{font-size:16.5px; margin-left:20px;}
+    blockquote{margin:28px 0; padding-left:18px; font-size:1.12rem; line-height:1.45;}
+
+    .share-row{flex-direction:column; align-items:flex-start; padding:26px 0 40px;}
+    .share-row .btn{width:100%; justify-content:center;}
+    .btn{min-height:46px;}
+
+    .references{padding:36px 0 60px;}
+    .references h2{font-size:1.05rem; margin-bottom:20px;}
+    .references li{font-size:13.5px; gap:12px; padding:13px 0; line-height:1.65;}
+
+    footer{padding:52px 0 calc(24px + env(safe-area-inset-bottom));}
+    .foot-top{padding-bottom:36px;}
+    .foot-cta .btn{width:100%; justify-content:center;}
+    .foot-links{gap:14px 20px;}
+    .foot-bottom{flex-direction:column; align-items:center; text-align:center; gap:8px;}
+  }
+
+  @media (max-width:380px){
+    .wrap{padding:0 16px;}
+    .article-body p{font-size:16px;}
+    .article-body p:first-of-type{font-size:17px;}
+  }
+
+  /* landscape phones: don't let the dropdown menu overflow */
+  @media (max-height:480px) and (max-width:900px){
+    .mobile-nav{padding-top:70px; gap:10px; overflow-y:auto; max-height:100vh;}
+  }
+
+  /* ---------- READABILITY & DEVICE POLISH ---------- */
+  .article-body p, .article-body li, .article-header .dek{text-wrap:pretty;}
+  .article-header h1, .article-body h2, .article-body h3, blockquote{text-wrap:balance;}
+  nav.scrolled{backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);}
+  a, button{-webkit-tap-highlight-color:rgba(31,77,58,.12);}
+  .references li a{overflow-wrap:anywhere;}
+  .references li::before{min-width:1.6em;}
+  .byline{flex-wrap:wrap;}
+
+  /* iPad / tablets */
+  @media (min-width:721px) and (max-width:1024px){
+    .article-body p, .article-body ul, .article-body ol{font-size:17.5px; line-height:1.75;}
+    .article-body p:first-of-type{font-size:19px;}
+    .article-body h2{margin-top:48px;}
+    .references li{font-size:14.5px;}
+  }
+
+  /* phones */
+  @media (max-width:720px){
+    .byline-text{font-size:12.5px;}
+    .tag-pill{font-size:10.5px;}
+    .mobile-nav{max-height:100vh; max-height:100dvh; overflow-y:auto;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    body{transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- in-text citation markers ---------- */
+  .article-body sup.cite{font-family:var(--mono); font-size:.68em; line-height:0; margin-left:2px; white-space:nowrap;}
+  .article-body sup.cite a{color:var(--pink); text-decoration:none; padding:0 1px;}
+  .article-body sup.cite a:hover{text-decoration:underline;}
+  .references li{scroll-margin-top:100px;}
+  .references li:target{background:rgba(198,255,107,.28);}
+
+  .article-body ul li strong{font-weight:700;}
+
+  /* ---------- research-article additions ---------- */
+  .abstract{background:var(--paper-dim); border-left:3px solid var(--forest); padding:22px 26px; margin:0 0 32px;}
+  .abstract h2{margin:0 0 12px !important; font-size:1.05rem !important; text-transform:uppercase; letter-spacing:.04em;}
+  .article-body .abstract p{font-size:15.5px; line-height:1.7; margin-bottom:0;}
+  .article-body .abstract p:first-of-type{font-size:15.5px;}
+  .keywords{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 36px; align-items:center;}
+  .keywords .k-label{font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:#5b6a5f; margin-right:4px;}
+  .table-wrap{margin:8px 0 12px; overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid var(--line-strong);}
+  .article-body table{width:100%; border-collapse:collapse; font-family:var(--body); font-size:14px; line-height:1.45; min-width:420px;}
+  .article-body th, .article-body td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top;}
+  .article-body th{font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.05em; background:var(--forest); color:var(--paper); font-weight:400; border-bottom:none;}
+  .article-body td.num, .article-body th.num{text-align:right; white-space:nowrap;}
+  .article-body tr.total td{font-weight:700; background:var(--paper-dim);}
+  .article-body td.pool{font-family:var(--mono); font-size:11.5px; color:var(--forest); text-transform:uppercase; letter-spacing:.03em;}
+  .tcap{font-family:var(--mono); font-size:12px; color:#5b6a5f; margin:0 0 30px !important; line-height:1.5 !important;}
+  .article-body .tcap{font-size:12px; color:#5b6a5f;}
+  .article-body h3.tt{font-size:1.05rem; margin:34px 0 10px;}
+  .author-box{border-top:1px solid var(--line-strong); margin-top:48px; padding-top:28px;}
+  .author-box h2{font-size:1.05rem !important; text-transform:uppercase; letter-spacing:.04em; margin:0 0 14px !important;}
+  .article-body .author-box p{font-size:15.5px; line-height:1.7; color:#33453b;}
+  .article-body .author-box p:first-of-type{font-size:15.5px; color:#33453b;}
+  .article-body sup.cite{font-family:var(--mono); font-size:.68em; line-height:0; margin-left:2px; white-space:nowrap;}
+  .article-body sup.cite a{color:var(--pink); text-decoration:none; padding:0 1px;}
+  .article-body sup.cite a:hover{text-decoration:underline;}
+  .references li{scroll-margin-top:100px;}
+  .references li:target{background:rgba(198,255,107,.28);}
+  .article-body ul li strong{font-weight:700;}
+  /* justified text */
+  .article-body p, .article-body li{text-align:justify; text-justify:inter-word; -webkit-hyphens:none; hyphens:none;}
+  .article-body blockquote, .article-body .tcap{text-align:left;}
+  .article-body h2{font-weight:700;}
+  @media (max-width:720px){ .abstract{padding:18px 18px;} .article-body table{font-size:13px;} .article-body th,.article-body td{padding:8px 9px;} }
+  .article-header h1{max-width:26ch;}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+{
+  "@type": "Article",
+  "@id": "https://econforyouth.com/articles/youth-fiscal-policy-exiting-or-existing#article",
+  "headline": "Youth Fiscal Policy: Is Youth at a Crossroad of Exiting and Existing?",
+  "description": "A local pulse check of 115 Pakistani students on whether they plan to leave the country, build wealth at home, or break the cycle. An Econ For Youth article by Fawad Waheed.",
+  "author": { "@type": "Person", "name": "Fawad Waheed" },
+  "publisher": { "@type": "NGO", "name": "Econ For Youth", "url": "https://econforyouth.com/" },
+  "mainEntityOfPage": "https://econforyouth.com/articles/youth-fiscal-policy-exiting-or-existing",
+  "datePublished": "2026-12-12",
+  "inLanguage": "en"
+},
+{
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://econforyouth.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://econforyouth.com/articles" },
+      { "@type": "ListItem", "position": 3, "name": "Youth Fiscal Policy: Is Youth at a Crossroad of Exiting and Existing?", "item": "https://econforyouth.com/articles/youth-fiscal-policy-exiting-or-existing" }
+  ]
+}
+]
+}
+</script></head>
+<body>
+
+<nav id="nav">
+  <a class="nav-logo" href="https://econforyouth.com/">
+    <svg class="nav-globe" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.4">
+      <circle cx="50" cy="50" r="42"/>
+      <ellipse cx="50" cy="50" rx="18" ry="42"/>
+      <ellipse cx="50" cy="50" rx="42" ry="18"/>
+      <path d="M8,50 A42,42 0 0,1 92,50" />
+      <path d="M14,32 A42,42 0 0,1 86,32" />
+      <path d="M14,68 A42,42 0 0,1 86,68" />
+    </svg>
+    Econ For Youth
+  </a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="https://econforyouth.com/#about">About</a>
+      <a href="https://econforyouth.com/#mission">Mission</a>
+      <a href="https://econforyouth.com/articles" class="current">Articles</a>
+    </div>
+    <a href="https://econforyouth.com/opportunities/volunteer" class="nav-cta">Join Our Team</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="https://econforyouth.com/#about">About</a>
+  <a href="https://econforyouth.com/#mission">Mission</a>
+  <a href="https://econforyouth.com/articles">Articles</a>
+  <a href="https://econforyouth.com/opportunities/volunteer">Join Our Team</a>
+</div>
+
+<!-- ================= ARTICLE HEADER ================= -->
+<header class="article-header">
+  <div class="wrap">
+    <div class="inner">
+      <a class="back-link" href="https://econforyouth.com/articles">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Articles
+      </a>
+      <div class="tag">Behavioral</div>
+      <h1>Youth Fiscal Policy: Is Youth at a Crossroad of Exiting and Existing?</h1>
+      <p class="dek">A local pulse check on what Pakistani students plan for their future children, and what it says about brain drain.</p>
+      <div class="byline">
+        <div class="byline-avatar">FW</div>
+        <div class="byline-text">
+          <strong>Fawad Waheed</strong>
+          Published <time datetime="2026-12-12">December 12, 2026</time> · 6 min read
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= ARTICLE BODY ================= -->
+  <article class="article-body">
+    <blockquote>Does the youth’s plan to leave really mean the rest want to stay in the crisis, or does it redefine what we assumed about them?</blockquote>
+
+    <div class="abstract">
+      <h2>Disclaimer</h2>
+      <p>The survey-based report only depicts the initial trends of a local pulse check and does not challenge the reports of well-reputed organizations.</p>
+    </div>
+
+    <div class="abstract">
+      <h2>Abstract</h2>
+      <p>The survey-based report is the result of a seven-day survey conducted in a local community via Online Google Forms. The survey comprised five different questions dealing with different aspects of economics. One of the questions targeted what Pakistani students were focusing their future on. They were given a set of four options:</p>
+      <ul style="margin:12px 0 12px 20px; font-size:15.5px; line-height:1.7;">
+        <li><strong>A. Building a Legacy,</strong> as I strive to create lasting wealth that can put my children in a financially strong position.</li>
+        <li><strong>B. Breaking the Cycle,</strong> as I only want to provide for my children and not put them through the financial turmoil my parents had to endure.</li>
+        <li><strong>C. Planning an Exit (Brain Drain),</strong> as I see no financial future for my children here and I want to build enough capital to exit the local economy.</li>
+        <li><strong>D. Focusing on Non-Material Values,</strong> as I want to give my children a good education and moral grounding but financial class stratification is not my priority.</li>
+      </ul>
+      <p>The article dissects the results of this survey with different approaches. With cross-tabulations, the article gives different conclusions than expected.</p>
+    </div>
+
+    <h2>Methodology</h2>
+
+    <p>The Econ For Youth, Pakistan team conducted an exploratory digital survey of students in our local community in order to identify a key question: whether students can afford to have a social life in this economy. The survey comprised five different questions with different focuses and aspects. One of the questions stated: <em>Given Pakistan’s economic state, what do you plan to do for your future children?</em> Based upon the options we had given, out of the 115 responses we received, only 32 planned on exiting the country. 40 students wanted to build a legacy of lasting generational wealth. 23 students wanted to break the traditional cycle, and the remaining 20 wanted to focus on non-materialistic values. The findings proved to be fruitful and corroborate the conclusion.</p>
+
+    <p>This study utilized a quantitative, cross-sectional descriptive survey design to examine the choices given to teenagers about their vision regarding their future. Data collection took place between November 7 and November 15, 2026.</p>
+
+    <p>Participants were recruited using non-probability convenience and snowball sampling via a self-administered online Google Form. Within the 9-member Econ for Youth — Pakistan Chapter team, survey distribution was primarily led by Umar Shahid, Fawad Waheed, and Taimoor, with outreach support from fellow team members across academic and peer networks. Participation was voluntary, and respondents were briefed on the study’s objective before submission.</p>
+
+    <p>One respondent said:</p>
+
+    <blockquote>I found this survey quite interesting because it goes beyond conventional economic questions and explores how financial circumstances influence students’ decisions, opportunities, and perspectives on life.</blockquote>
+
+    <p>Another said:</p>
+
+    <blockquote>The overall experience was thoughtful and engaging. The questions encouraged me to think about financial responsibility, social values, equality, and practical decision-making.</blockquote>
+
+    <p>Since the survey was only an exploratory pulse check, therefore, it only focused upon the initial trends of a local community and in no way signifies the national representation.</p>
+
+    <h2>Results</h2>
+
+    <p>Respondents were asked to identify the core motivation driving their academic and career effort. Responses reveal a deeply divided outlook on domestic economic mobility, with nearly three in ten respondents actively planning to leave the country. Out of the 115 students:</p>
+
+    <ul>
+      <li>40 students are planning on staying back in the country and focusing on a lasting legacy.</li>
+      <li>32 students plan on exiting the country.</li>
+      <li>23 students have decided to break the traditional cycle of economic dependence.</li>
+      <li>20 students want to focus on non-materialistic values.</li>
+    </ul>
+
+    <div class="table-wrap"><table><thead><tr><th class="num">No. of students</th><th class="num">Share</th><th>Choice of option</th><th>Interpretation of the choice</th></tr></thead><tbody>
+      <tr><td class="num">40</td><td class="num">34.8%</td><td>Building a Legacy</td><td>Accumulating lasting local financial stability and assets for future children</td></tr>
+      <tr><td class="num">32</td><td class="num">27.8%</td><td>Planning an Exit</td><td>Securing credentials and savings to emigrate away from limited local prospects</td></tr>
+      <tr><td class="num">23</td><td class="num">20.0%</td><td>Breaking the Traditional Cycle</td><td>Insulating future dependents from the financial instability experienced by parents</td></tr>
+      <tr><td class="num">20</td><td class="num">17.4%</td><td>Focus on Non-Materialistic Values</td><td>Prioritizing intellectual growth, ethics, and education over class mobility</td></tr>
+      <tr class="total"><td class="num">115</td><td class="num">100%</td><td>Total</td><td></td></tr>
+    </tbody></table></div>
+    <p class="tcap">Share = number of students ÷ 115 respondents.</p>
+
+    <h2>Discussion</h2>
+
+    <p>Out of the 115 students we questioned regarding their future, based upon the current economic situation of Pakistan, only 32 students were planning on exiting Pakistan. Does that highlight that the remaining 83 students want to stay back in the crisis, or does it redefine the existing assumptions about the youth?</p>
+
+    <h3>Brain Drain</h3>
+
+    <p>The substantial cause behind Pakistan’s youth exiting the country is based upon the underscored previous reports that emphasize that, due to certain factors, the youth tends to focus on building their wealth outside the system. Our focus isn’t identifying those factors; our focus is redefining or substituting those factors. Reports by First Post, IPSOS, and Gallup Pakistan unveil irregularities, with some stating that much of the youth is committed to the country while much of the youth plans on a silent exit.</p>
+
+    <p>While the reports may be taken into account, our exploratory survey, based on a local community of 115 students, suggested otherwise. The question was simple: given Pakistan’s economic status, what future do they plan for themselves and their children? Only 32 students planned on leaving the country. Then, what do the other students plan on doing? Around one-third of the total students (40 students) wanted to stay in Pakistan and build lasting wealth to put their children in a financially strong position. Combined, 43 students want to break the traditional cycle of economic crisis (23 students) or focus on non-materialistic values without considering financial requirements as a priority (20 students).</p>
+
+    <p>This highlights a crucial aspect that has been overlooked for ages. This not only addresses the undermined stay-back, but also puts forth a fruitful insight: that youth believe in unworldly values.</p>
+
+    <blockquote>The youth isn’t leaving its homeland in search of better stability outside the system; it has decided to stay back, focus on moral values, and break the existing cycle of economic insecurity.</blockquote>
+
+    <p>Rather than tangling ourselves in a never-ending debate about whether we should stay or not, it calls attention to why some decided to leave and why some want to stay back and fix. As one of the respondents said:</p>
+
+    <blockquote>In Pakistan, I don’t see a bright future for myself. I do not have many opportunities. We have to pay extremely high university fees to receive quality education, and even this so-called quality education does not meet international standards.</blockquote>
+
+    <p>This points out a series of systematic failures that need to be addressed to make Pakistan a better place for our children to thrive.</p>
+
+    <p>Moreover, it has been observed that the households that experience visible stress at the end of the month have their children opting for opportunities outside the current system. This highlights a crucial aspect: when young minds are subjected to a financially restricted environment, their mindset is shaped in a way that looks beyond the accessible resources. Students are, therefore, keen to learn more about the opportunities that exist in other countries while they overlook the resources they have in their own community.</p>
+
+    <p>The survey doesn’t target the previous reports or claims, but at the same time, it focuses on a different aspect that has never been discussed. Therefore, are we ready to accept that youth doesn’t necessarily need to plan their future outside the system?</p>
+
+    <div class="author-box">
+      <h2>About the Author</h2>
+      <p>Fawad Waheed is an intermediate student based in Okara, Punjab, journaling with a focus on addressing the economic crisis, legal instability, and political expulsion.</p>
+    </div>
+  </article>
+
+  <div class="share-row">
+    <span class="tag-pill">Behavioral</span>
+    <a class="btn solid" href="https://econforyouth.com/articles"><span>More articles</span></a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-cta">
+        <a href="https://ig.me/m/econforyouth" class="btn solid"><span>DM for collaborations</span></a>
+        <div class="foot-links">
+          <a href="https://econforyouth.com/#about">About</a>
+          <a href="https://econforyouth.com/#mission">Mission</a>
+          <a href="https://econforyouth.com/articles">Articles</a>
+          <a href="https://econforyouth.com/opportunities/volunteer">Volunteer</a>
+          <a href="https://instagram.com/econforyouth">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Econ For Youth — Student-Led Initiative</span>
+      <span>Exploring Economics Together Through Curiosity</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // reveal the page only once fonts are ready, so there's no visible font swap/glitch,
+  // and it triggers the header's entrance animation for a smooth open
+  function revealPage(){ document.body.classList.add('loaded'); }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(revealPage);
+    setTimeout(revealPage, 600); // safety fallback if fonts take too long
+  } else {
+    revealPage();
+  }
+
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  const navBurger = document.getElementById('navBurger');
+  const mobileNav = document.getElementById('mobileNav');
+  function closeMobileNav(){
+    navBurger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    navBurger.setAttribute('aria-expanded','false');
+  }
+  navBurger.addEventListener('click', () => {
+    const isOpen = navBurger.classList.toggle('open');
+    mobileNav.classList.toggle('open', isOpen);
+    navBurger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', closeMobileNav);
+  });
+
+  if (window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('mousemove', (e) => {
+        const r = btn.getBoundingClientRect();
+        const x = (e.clientX - r.left - r.width / 2) * 0.18;
+        const y = (e.clientY - r.top - r.height / 2) * 0.3;
+        btn.style.transform = `translate(${x}px, ${y}px)`;
+      });
+      btn.addEventListener('mouseleave', () => { btn.style.transform = 'translate(0,0)'; });
+    });
+  }
+</script>
+</body>
+</html>
