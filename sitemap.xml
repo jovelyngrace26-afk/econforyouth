@@ -153,4 +153,17 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://econforyouth.com/articles/written-articles/article-retirement-saving-plans</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://econforyouth.com/articles/written-articles/article-from-the-lagoon-to-the-market</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+
 </urlset>
