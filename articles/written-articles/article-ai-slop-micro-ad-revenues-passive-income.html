@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>How AI Slop Turns Micro Ad Revenues into Passive Income Aural Farms | Econ For Youth</title>
+<meta name="description" content="AI videos cost almost nothing to make. A look at the business model behind AI slop, who profits from it, and what our attention pays. An Econ For Youth article by Lai Hei Yan Joanne.">
+<link rel="canonical" href="https://econforyouth.com/articles/ai-slop">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Lai Hei Yan Joanne">
+<meta name="theme-color" content="#1f4d3a">
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="Econ For Youth">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://econforyouth.com/articles/ai-slop">
+<meta property="og:title" content="How AI Slop Turns Micro Ad Revenues into Passive Income Aural Farms | Econ For Youth">
+<meta property="og:description" content="AI videos cost almost nothing to make. A look at the business model behind AI slop, who profits from it, and what our attention pays.">
+<meta property="og:image" content="https://econforyouth.com/assets/og-image.jpg">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How AI Slop Turns Micro Ad Revenues into Passive Income Aural Farms | Econ For Youth">
+<meta name="twitter:description" content="AI videos cost almost nothing to make. A look at the business model behind AI slop, who profits from it, and what our attention pays.">
+<meta name="twitter:image" content="https://econforyouth.com/assets/og-image.jpg">
+
+<link rel="apple-touch-icon" sizes="180x180" href="https://econforyouth.com/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://econforyouth.com/icons/android-chrome-512x512.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://econforyouth.com/icons/android-chrome-192x192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Montserrat:ital,wght@0,100;0,400;0,500;0,600;0,700;1,500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101d16;
+    --paper:#f6f4ec;
+    --paper-dim:#ece8db;
+    --forest:#1f4d3a;
+    --forest-deep:#122b20;
+    --lime:#c6ff6b;
+    --pink:#ff5fa2;
+    --line: rgba(16,29,22,.16);
+    --line-strong: rgba(16,29,22,.4);
+    --display: 'Source Serif 4', Georgia, serif;
+    --body: 'Montserrat', sans-serif;
+    --mono: 'Space Mono', monospace;
+    --maxw: 1180px;
+    --article-w: 720px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.55;
+    overflow-x:hidden;
+    opacity:0;
+    transition:opacity .5s ease;
+  }
+  body.loaded{opacity:1;}
+  ::selection{background:#f6dbdf;color:var(--ink);}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    color:var(--ink);
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;background:var(--pink);border-radius:50%;display:inline-block;}
+
+  h1,h2,h3{font-family:var(--display); font-weight:600; letter-spacing:0; color:var(--ink);}
+
+  .btn{
+    font-family:var(--mono);
+    font-size:13px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    border:1.5px solid var(--ink);
+    padding:13px 22px;
+    background:transparent;
+    border-radius:999px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+    transition: color .35s ease, border-color .35s ease;
+  }
+  .btn::before{
+    content:"";
+    position:absolute; inset:0;
+    background:var(--ink);
+    transform:translateY(101%);
+    transition:transform .35s cubic-bezier(.6,0,.3,1);
+    z-index:0;
+  }
+  .btn span{position:relative; z-index:1; transition:color .35s ease;}
+  .btn:hover{color:var(--paper);}
+  .btn:hover::before{transform:translateY(0);}
+  .btn.solid{background:var(--ink); color:var(--paper);}
+  .btn.solid::before{background:var(--lime);}
+  .btn.solid:hover{color:var(--ink);}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed; top:0; left:0; right:0; z-index:150;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 28px;
+    transition:background .3s ease, border-color .3s ease;
+    border-bottom:1px solid transparent;
+  }
+  nav.scrolled{background:rgba(246,244,236,.86); backdrop-filter:blur(10px); border-color:var(--line);}
+  .nav-logo{
+    display:flex; align-items:center; gap:10px;
+    font-family:'Bricolage Grotesque', sans-serif; font-weight:700; font-size:17px;
+  }
+  .nav-globe{width:22px;height:22px;}
+  .nav-links{display:flex; gap:28px; font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em;}
+  .nav-links a{position:relative; padding-bottom:3px;}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1.5px;background:var(--forest);transition:width .3s ease;}
+  .nav-links a:hover::after{width:100%;}
+  .nav-links a.current::after{width:100%;}
+  @media (max-width:720px){ .nav-links{display:none;} }
+
+  .nav-right{display:flex; align-items:center; gap:28px;}
+  .nav-cta{
+    padding:8px 16px;
+    border:1.5px solid var(--ink);
+    border-radius:999px;
+    transition:background .3s ease, color .3s ease;
+    font-family:var(--mono);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    position:relative;
+  }
+  .nav-cta::after{ display:none; }
+  .nav-cta:hover{ background:var(--ink); color:var(--paper); }
+  @media (max-width:720px){ .nav-cta{display:none;} }
+
+  .nav-burger{
+    display:none;
+    flex-direction:column;
+    justify-content:space-between;
+    width:26px; height:18px;
+    background:none; border:none; padding:0; cursor:pointer;
+    z-index:110;
+  }
+  .nav-burger span{
+    display:block; width:100%; height:2px;
+    background:var(--ink);
+    border-radius:2px;
+    transition:transform .3s ease, opacity .3s ease;
+  }
+  .nav-burger.open span:nth-child(1){ transform:translateY(8px) rotate(45deg); }
+  .nav-burger.open span:nth-child(2){ opacity:0; }
+  .nav-burger.open span:nth-child(3){ transform:translateY(-8px) rotate(-45deg); }
+
+  .mobile-nav{
+    display:none;
+    position:fixed;
+    top:0; left:0; right:0;
+    background:var(--paper);
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    padding:88px 28px 28px;
+    height:auto;
+    transform:translateY(-100%);
+    transition:transform .4s cubic-bezier(.2,.7,.3,1);
+    z-index:105;
+    font-family:var(--mono);
+    font-size:15px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    border-bottom:1px solid var(--line-strong);
+    box-shadow:0 20px 40px -24px rgba(0,0,0,.3);
+  }
+  .mobile-nav.open{ transform:translateY(0); }
+
+  @media (max-width:720px){
+    .nav-burger{ display:flex; }
+    .mobile-nav{ display:flex; }
+  }
+
+  /* ---------- ARTICLE HEADER ---------- */
+  .article-header{
+    padding:150px 0 50px;
+    background: linear-gradient(356deg, rgba(246, 244, 236, 1) 0%, rgba(209, 255, 240, 0.77) 91%, rgba(246, 244, 236, 1) 100%);
+    border-bottom:1px solid var(--line-strong);
+  }
+  .article-header .inner{max-width:var(--article-w); margin:0 auto;}
+  .back-link{
+    font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase;
+    display:inline-flex; align-items:center; gap:8px; color:#33453b;
+    margin-bottom:26px;
+  }
+  .back-link svg{width:14px; height:14px;}
+  .back-link:hover{color:var(--ink);}
+  .article-header .tag{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--pink);
+  }
+  .article-header h1{
+    font-size:clamp(2rem,4.6vw,3.2rem);
+    line-height:1.1;
+    margin-top:16px;
+    max-width:22ch;
+  }
+  .article-header .dek{
+    font-size:18px;
+    color:#33453b;
+    margin-top:20px;
+    max-width:56ch;
+    line-height:1.6;
+  }
+  .byline{
+    display:flex; align-items:center; gap:14px;
+    margin-top:34px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+  }
+  .byline-avatar{
+    width:38px; height:38px; border-radius:50%;
+    background:var(--forest);
+    color:var(--paper);
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--display); font-weight:700; font-size:14px;
+    flex-shrink:0;
+  }
+  .byline-text{font-family:var(--mono); font-size:12px; letter-spacing:.02em; color:#33453b; line-height:1.5;}
+  .byline-text strong{color:var(--ink); font-weight:700; display:block; font-size:13px; margin-bottom:2px;}
+
+  /* ---------- smooth entrance ---------- */
+  .article-header .back-link,
+  .article-header .tag,
+  .article-header h1,
+  .article-header .dek,
+  .article-header .byline{
+    opacity:0;
+    transform:translateY(14px);
+  }
+  body.loaded .article-header .back-link{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .05s forwards; }
+  body.loaded .article-header .tag{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .12s forwards; }
+  body.loaded .article-header h1{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .18s forwards; }
+  body.loaded .article-header .dek{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .26s forwards; }
+  body.loaded .article-header .byline{ animation: header-in .6s cubic-bezier(.2,.7,.3,1) .34s forwards; }
+  @keyframes header-in{
+    to{ opacity:1; transform:translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .article-header .back-link, .article-header .tag, .article-header h1, .article-header .dek, .article-header .byline{
+      animation:none !important; opacity:1; transform:none;
+    }
+  }
+
+  /* ---------- ARTICLE BODY ---------- */
+  .article-body{
+    max-width:var(--article-w);
+    margin:0 auto;
+    padding:56px 0 20px;
+  }
+  .article-body p{
+    font-size:17px;
+    line-height:1.75;
+    color:#1c2921;
+    margin-bottom:24px;
+  }
+  .article-body p:first-of-type{
+    font-size:19px;
+    color:var(--ink);
+  }
+  .article-body h2{
+    font-size:clamp(1.4rem,3vw,1.9rem);
+    line-height:1.25;
+    margin:52px 0 20px;
+  }
+  .article-body h3{
+    font-size:1.2rem;
+    line-height:1.3;
+    margin:38px 0 14px;
+  }
+  .article-body ul, .article-body ol{
+    margin:0 0 24px 22px;
+    font-size:17px;
+    line-height:1.75;
+    color:#1c2921;
+  }
+  .article-body li{margin-bottom:8px;}
+  .article-body figure{margin:40px 0;}
+  .article-body figure img{width:100%; border:1px solid var(--line-strong);}
+  .article-body figcaption{
+    font-family:var(--mono);
+    font-size:12px;
+    color:#5b6a5f;
+    margin-top:10px;
+    line-height:1.5;
+  }
+  blockquote{
+    margin:40px 0;
+    padding:4px 0 4px 26px;
+    border-left:2px solid var(--pink);
+    font-family:var(--display);
+    font-style:italic;
+    font-weight:500;
+    font-size:1.3rem;
+    line-height:1.45;
+    color:var(--ink);
+  }
+  .article-body strong{font-weight:700;}
+  .article-body a.inline-link{
+    text-decoration:underline;
+    text-decoration-color:var(--line-strong);
+    text-underline-offset:3px;
+    transition:text-decoration-color .25s ease;
+  }
+  .article-body a.inline-link:hover{text-decoration-color:var(--ink);}
+
+  .share-row{
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;
+    max-width:var(--article-w); margin:0 auto; padding:36px 0 60px; border-bottom:1px solid var(--line);
+  }
+  .tag-pill{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.06em;
+    border:1px solid var(--line-strong); padding:7px 14px;
+  }
+
+  /* ---------- REFERENCES ---------- */
+  .references{
+    max-width:var(--article-w);
+    margin:0 auto;
+    padding:56px 0 90px;
+  }
+  .references h2{
+    font-size:1.15rem;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    margin-bottom:26px;
+  }
+  .references ol{
+    list-style:none;
+    counter-reset:refs;
+    font-family:var(--body);
+    font-size:14px;
+    line-height:1.7;
+    color:#33453b;
+  }
+  .references li{
+    counter-increment:refs;
+    display:flex;
+    gap:14px;
+    padding:14px 0;
+    border-top:1px solid var(--line);
+  }
+  .references li:first-child{border-top:1px solid var(--line-strong);}
+  .references li::before{
+    content:counter(refs);
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--pink);
+    flex-shrink:0;
+    padding-top:1px;
+  }
+  .references li a{
+    text-decoration:underline;
+    text-decoration-color:var(--line-strong);
+    text-underline-offset:3px;
+    word-break:break-word;
+  }
+  .references li a:hover{text-decoration-color:var(--ink);}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--forest-deep); color:var(--paper); padding:70px 0 28px;}
+  .foot-top{display:flex; justify-content:center; gap:30px; flex-wrap:wrap; padding-bottom:50px; border-bottom:1px solid rgba(246,244,236,.15);}
+  .foot-cta{display:flex; flex-direction:column; gap:16px; align-items:center; text-align:center;}
+  .foot-links{font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.06em; display:flex; justify-content:center; gap:22px; flex-wrap:wrap;}
+  .foot-bottom{display:flex; justify-content:space-between; padding-top:24px; font-family:var(--mono); font-size:11px; color:#a9b3ab; flex-wrap:wrap; gap:10px;}
+
+  /* ---------- RESPONSIVE: tablet / iPad ---------- */
+  html{-webkit-text-size-adjust:100%; text-size-adjust:100%;}
+  .article-body p, .article-body li, .references li{overflow-wrap:break-word;}
+  .nav-burger{position:relative;}
+  .nav-burger::after{content:"";position:absolute; inset:-14px;} /* bigger tap area */
+  .mobile-nav a{padding:6px 0;}
+
+  @media (max-width:1024px){
+    .wrap{padding:0 40px;}
+    nav{padding:16px 32px;}
+    .article-header{padding:128px 0 44px;}
+    .article-header h1{max-width:none;}
+    .article-body, .share-row, .references{max-width:680px;}
+  }
+
+  /* ---------- RESPONSIVE: phones ---------- */
+  @media (max-width:720px){
+    .wrap{padding:0 20px;}
+    nav{padding:14px 20px; padding-top:max(14px, env(safe-area-inset-top));}
+    .mobile-nav{padding:84px 24px 28px;}
+    .article-header{padding:100px 0 32px;}
+    .back-link{margin-bottom:20px;}
+    .article-header h1{font-size:clamp(1.75rem,7.4vw,2.3rem); line-height:1.15; margin-top:12px;}
+    .article-header .dek{font-size:16px; line-height:1.6; margin-top:16px;}
+    .byline{margin-top:26px; padding-top:20px;}
+
+    .article-body{padding:34px 0 8px;}
+    .article-body p{font-size:16.5px; line-height:1.7; margin-bottom:20px;}
+    .article-body p:first-of-type{font-size:17.5px;}
+    .article-body h2{margin:38px 0 14px;}
+    .article-body h3{margin:30px 0 12px;}
+    .article-body ul, .article-body ol{font-size:16.5px; margin-left:20px;}
+    blockquote{margin:28px 0; padding-left:18px; font-size:1.12rem; line-height:1.45;}
+
+    .share-row{flex-direction:column; align-items:flex-start; padding:26px 0 40px;}
+    .share-row .btn{width:100%; justify-content:center;}
+    .btn{min-height:46px;}
+
+    .references{padding:36px 0 60px;}
+    .references h2{font-size:1.05rem; margin-bottom:20px;}
+    .references li{font-size:13.5px; gap:12px; padding:13px 0; line-height:1.65;}
+
+    footer{padding:52px 0 calc(24px + env(safe-area-inset-bottom));}
+    .foot-top{padding-bottom:36px;}
+    .foot-cta .btn{width:100%; justify-content:center;}
+    .foot-links{gap:14px 20px;}
+    .foot-bottom{flex-direction:column; align-items:center; text-align:center; gap:8px;}
+  }
+
+  @media (max-width:380px){
+    .wrap{padding:0 16px;}
+    .article-body p{font-size:16px;}
+    .article-body p:first-of-type{font-size:17px;}
+  }
+
+  /* landscape phones: don't let the dropdown menu overflow */
+  @media (max-height:480px) and (max-width:900px){
+    .mobile-nav{padding-top:70px; gap:10px; overflow-y:auto; max-height:100vh;}
+  }
+
+  /* ---------- READABILITY & DEVICE POLISH ---------- */
+  .article-body p, .article-body li, .article-header .dek{text-wrap:pretty;}
+  .article-header h1, .article-body h2, .article-body h3, blockquote{text-wrap:balance;}
+  nav.scrolled{backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);}
+  a, button{-webkit-tap-highlight-color:rgba(31,77,58,.12);}
+  .references li a{overflow-wrap:anywhere;}
+  .references li::before{min-width:1.6em;}
+  .byline{flex-wrap:wrap;}
+
+  /* iPad / tablets */
+  @media (min-width:721px) and (max-width:1024px){
+    .article-body p, .article-body ul, .article-body ol{font-size:17.5px; line-height:1.75;}
+    .article-body p:first-of-type{font-size:19px;}
+    .article-body h2{margin-top:48px;}
+    .references li{font-size:14.5px;}
+  }
+
+  /* phones */
+  @media (max-width:720px){
+    .byline-text{font-size:12.5px;}
+    .tag-pill{font-size:10.5px;}
+    .mobile-nav{max-height:100vh; max-height:100dvh; overflow-y:auto;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    body{transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- in-text citation markers ---------- */
+  .article-body sup.cite{font-family:var(--mono); font-size:.68em; line-height:0; margin-left:2px; white-space:nowrap;}
+  .article-body sup.cite a{color:var(--pink); text-decoration:none; padding:0 1px;}
+  .article-body sup.cite a:hover{text-decoration:underline;}
+  .references li{scroll-margin-top:100px;}
+  .references li:target{background:rgba(198,255,107,.28);}
+
+  .article-body ul li strong{font-weight:700;}
+
+  .article-body figcaption a{text-decoration:underline; text-decoration-color:var(--line-strong); text-underline-offset:3px;}
+
+  /* justified text */
+  .article-body p, .article-body li{
+    text-align:justify;
+    text-justify:inter-word;
+    -webkit-hyphens:none;
+    hyphens:none;
+  }
+  .article-body blockquote{text-align:left;}
+
+  .article-body h2{font-weight:700;}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+{
+  "@type": "Article",
+  "@id": "https://econforyouth.com/articles/ai-slop#article",
+  "headline": "How AI Slop Turns Micro Ad Revenues into Passive Income Aural Farms",
+  "description": "AI videos cost almost nothing to make. A look at the business model behind AI slop, who profits from it, and what our attention pays.",
+  "author": { "@type": "Person", "name": "Lai Hei Yan Joanne" },
+  "publisher": { "@type": "NGO", "name": "Econ For Youth", "url": "https://econforyouth.com/" },
+  "mainEntityOfPage": "https://econforyouth.com/articles/ai-slop",
+  "datePublished": "2026-12-29",
+  "inLanguage": "en"
+},
+{
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://econforyouth.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://econforyouth.com/articles" },
+      { "@type": "ListItem", "position": 3, "name": "How AI Slop Turns Micro Ad Revenues into Passive Income Aural Farms", "item": "https://econforyouth.com/articles/ai-slop" }
+  ]
+}
+]
+}
+</script>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="nav-logo" href="https://econforyouth.com/">
+    <svg class="nav-globe" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.4">
+      <circle cx="50" cy="50" r="42"/>
+      <ellipse cx="50" cy="50" rx="18" ry="42"/>
+      <ellipse cx="50" cy="50" rx="42" ry="18"/>
+      <path d="M8,50 A42,42 0 0,1 92,50" />
+      <path d="M14,32 A42,42 0 0,1 86,32" />
+      <path d="M14,68 A42,42 0 0,1 86,68" />
+    </svg>
+    Econ For Youth
+  </a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="https://econforyouth.com/#about">About</a>
+      <a href="https://econforyouth.com/#mission">Mission</a>
+      <a href="https://econforyouth.com/articles" class="current">Articles</a>
+    </div>
+    <a href="https://econforyouth.com/opportunities/volunteer" class="nav-cta">Join Our Team</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="https://econforyouth.com/#about">About</a>
+  <a href="https://econforyouth.com/#mission">Mission</a>
+  <a href="https://econforyouth.com/articles">Articles</a>
+  <a href="https://econforyouth.com/opportunities/volunteer">Join Our Team</a>
+</div>
+
+<!-- ================= ARTICLE HEADER ================= -->
+<header class="article-header">
+  <div class="wrap">
+    <div class="inner">
+      <a class="back-link" href="https://econforyouth.com/articles">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Articles
+      </a>
+      <div class="tag">Industry</div>
+      <h1>How AI Slop Turns Micro Ad Revenues into Passive Income Aural Farms</h1>
+      <p class="dek">AI videos cost almost nothing to make. A look at the business model behind AI slop, who profits from it, and what our attention pays.</p>
+      <div class="byline">
+        <div class="byline-avatar">LJ</div>
+        <div class="byline-text">
+          <strong>Lai Hei Yan Joanne</strong>
+          Published <time datetime="2026-12-29">December 29, 2026</time> · 7 min read
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= ARTICLE BODY ================= -->
+  <article class="article-body">
+    <p>The Oxford word of 2024 was neither hope, nor crisis, nor technology – but 'brain rot', a phrase attributed to Thoreau which has seen renewed use to describe the psychological effects of consuming low-value online material. Within just one year, use of this term rose by 230 per cent.<sup class="cite"><a href="#ref-1" aria-label="Reference 1">[1]</a></sup> Likewise, a novel term has emerged to describe the flood of AI-produced videos now dominating online recommendation services – 'AI slop'. While typically analysed as a problematic or harmful type of online content, here we analyse AI slop as a novel business model and explore how platforms organise and distribute money. Underlying each bizarre AI video is a logic of low-cost content creation, aggregated micro-fees for every thousand views and recommendation algorithms favouring high volumes. Advertisers then convert viewers' attention into money. Together these create an economically rational system whereby AI slop generates (fragile and highly uneven) income. Crucially, however, it is not what this system produces which is most significant – it is what it sustains. A self-contained loop develops in which poor-quality attention fuels AI, and AI produces further poor-quality attention.<sup class="cite"><a href="#ref-2" aria-label="Reference 2">[2]</a></sup></p>
+
+    <h2>The Age of AI Brainrot</h2>
+
+    <p>Extensive data show that 278 channels among the world's top 15,000 most popular channels exclusively post AI slop – accumulating over 63 billion views and 221 million subscribers. Modelled ad revenues total around $117 million per year.<sup class="cite"><a href="#ref-3" aria-label="Reference 3">[3]</a></sup> More recently, it has been shown that over a fifth of videos shown to new YouTube users fall into the AI slop category.<sup class="cite"><a href="#ref-4" aria-label="Reference 4">[4]</a></sup> Further, of the first 500 Shorts videos shown to users, 104 were pure AI slop and a further third were labelled as 'brain rot' – videos optimised for engagement and thus categorised as low-value content, of which AI slop is a subset.<sup class="cite"><a href="#ref-3" aria-label="Reference 3">[3]</a></sup></p>
+
+    <h2>What is being harvested?</h2>
+
+    <p>Economically, slop constitutes an externalised resource. Platforms offer advertisers access to people's attention and an algorithmic interface to deliver content to them. As argued by social scientist Hera Hyeonseo Lee, platforms 'assetize' people's attention – transforming it into an asset to help secure and sustain particular market values – with 'brain rot' as the associated negative consequence.<sup class="cite"><a href="#ref-5" aria-label="Reference 5">[5]</a></sup> Above this base layer of attention exchange (where people trade their attention and behaviour for free online content) sits a further layer of rules which convert attention into quantifiable and tradeable 'ad impressions'.<sup class="cite"><a href="#ref-6" aria-label="Reference 6">[6]</a></sup> AI slop is the lowest-cost content to feed this process. Rather than being viewed, AI slop is optimised to be 'counted' – with videos of less than 15 seconds and 'click-bait' text encouraging users to watch, reliably securing both higher numbers of views and less comment interaction. This is precisely the kind of content which is optimised for algorithmic processing and not for people.<sup class="cite"><a href="#ref-7" aria-label="Reference 7">[7]</a></sup></p>
+
+    <p>Even more specifically, AI-generated 'fruit novelas' – stories involving talking fruit – attracted over 300 million views in one quarter. These videos were structured to meet algorithmic criteria for retaining viewers' attention, without regard for human narrative quality. Furthermore, they utilised themes of 'scandal' and 'financial salvation' to maximise their monetisation potential.<sup class="cite"><a href="#ref-8" aria-label="Reference 8">[8]</a></sup> As noted by scholars, while 'brain rot' still incorporates some creative elements, AI slop reduces content to a spam-based logic and homogenises culture.<sup class="cite"><a href="#ref-9" aria-label="Reference 9">[9]</a></sup> For economics, this means that whereas brainrot is 'bad' culture, AI slop is industrially produced 'bad' culture to fill online attention space.</p>
+
+    <h2>Zero-Cost Content Creation</h2>
+
+    <p>As previously noted, when the cost of producing a unit of content falls close to zero, rational producers will maximise output. Now, a single person can run an AI content production system for around $300 per month, $200 for AI-based content creation, $15 for an AI 'avatar' generator and $15 for an AI messaging service.<sup class="cite"><a href="#ref-10" aria-label="Reference 10">[10]</a></sup> An hour's AI documentary costs between $1.50 and $4.50 to produce, and a 60-second AI-narrated Short costs around $0.15–0.55 in tool costs together with about five minutes' production time – a fraction of the previous full evening's work required.<sup class="cite"><a href="#ref-11" aria-label="Reference 11">[11]</a></sup></p>
+
+    <p>At the extreme, one solo operation (with no technical expertise) used AI coding to create 1,497 Short videos across 67 channels – for a total subscription cost of just $4,313.76. By contrast, producing an equivalent amount of content using human labour would cost between $179,000 and $1.21 million per month – 138 to 935 times more.<sup class="cite"><a href="#ref-12" aria-label="Reference 12">[12]</a></sup> As mentioned, 'faceless' channels (without people and without physical studios) have become the typical form of AI content production – using automated processes to generate scripts, voices and images and upload videos.<sup class="cite"><a href="#ref-13" aria-label="Reference 13">[13]</a></sup> Forbes has described similar processes being used to create and automate sales of digital goods by other 'faceless' content producers – demonstrating the re-use of this system across different areas.<sup class="cite"><a href="#ref-14" aria-label="Reference 14">[14]</a></sup></p>
+
+    <p>Two key economic principles explain why this system is rational (and not just a case of 'doing as little work as possible'). Firstly, where platforms cannot recognise the difference between content created by people and that created by generative AI, creators replace their labour with AI – a process termed 'GenAI-induced effort degradation'.<sup class="cite"><a href="#ref-15" aria-label="Reference 15">[15]</a></sup> Secondly, in a recent analysis of ad-supported online platforms, it is shown that to maximise revenues, platforms deliberately include some sub-optimal (for specific viewers) content in their recommendations to exploit positive externalities. Moreover, optimal practice sees high-ability creators favoured and excludes lower-ability ones.<sup class="cite"><a href="#ref-16" aria-label="Reference 16">[16]</a></sup> Algorithmic recommenders are thus not neutral – they are actively organised to maximise platform revenues. AI slop is what gets caught in the net when algorithms optimise for seconds of viewers' attention rather than for their welfare. As noted earlier, platforms have tolerated AI slop because each additional minute of cheaply acquired online viewing time represents further ad-sellable content – and the cost of providing this content is not incurred by the platform but by viewers' attention.<sup class="cite"><a href="#ref-6" aria-label="Reference 6">[6]</a></sup></p>
+
+    <h2>Our Economy and AI Slop</h2>
+
+    <p>Platforms are now breaking down their own AI slop arbitrage – recognising that the externalised resource had become costly. In July 2025, YouTube re-labelled its policy on 'repetitive' content as 'inauthentic' content and confirmed that mass-produced and templateised content has never been allowed to be monetised.<sup class="cite"><a href="#ref-17" aria-label="Reference 17">[17]</a></sup><sup class="cite"><a href="#ref-18" aria-label="Reference 18">[18]</a></sup> However, channels using AI can continue to monetise provided that their content is original.<sup class="cite"><a href="#ref-19" aria-label="Reference 19">[19]</a></sup> A year later, YouTube divided inauthentic content further into three groups: templateised and generic content; content regarded as unpleasant or alarming; and AI-created content discussing sensitive issues such as health and finance.<sup class="cite"><a href="#ref-20" aria-label="Reference 20">[20]</a></sup> From February 2027, new channels must double the amount of time that videos are watched before they can share in ad revenues – and importantly, rules apply to the whole channel, so that a single well-produced video cannot save fifty 'copy-cat' videos.<sup class="cite"><a href="#ref-18" aria-label="Reference 18">[18]</a></sup> Indeed, YouTube's CEO now refers to AI slop and has committed to enhancing detection of both spam and clickbait.<sup class="cite"><a href="#ref-21" aria-label="Reference 21">[21]</a></sup> Creators are cautious about these developments and marketers are excited.<sup class="cite"><a href="#ref-21" aria-label="Reference 21">[21]</a></sup> For those setting up automated content channels, however, the uncertainty around the rules constitutes an added cost.</p>
+
+    <p>As mentioned, the policy changes make good economic sense. As analysed by Lee (2026b), platforms transform 'brain rot' into ad revenues (of the order of $55 billion for just one quarter at Meta and $77 billion at Alphabet); these in turn fund around $650 billion of planned AI expenditure for 2026.<sup class="cite"><a href="#ref-2" aria-label="Reference 2">[2]</a></sup> AI tools created with this money then flow back to the platforms to further facilitate extraction. And the 'brain rot' which results is used to fuel demand for AI 'help' – so that 'brain rot' becomes not merely a by-product of the system but integral to its functioning. As Lee (2026b) explains, the same economy may benefit in two ways – first by depleting people's attention and then by selling prompts and tools to offset this loss.<sup class="cite"><a href="#ref-2" aria-label="Reference 2">[2]</a></sup> Far from being a side effect, this dependency becomes embedded in the business model. AI slop is thus the lowest-cost input to the most lucrative part of this system. And the trillion-dollar valuations upstream are partly underpinned by the downstream 'seconds' of attention which are extracted. As noted earlier, formal economic modelling also shows that generative AI asymmetrically reduces the cost of low-quality content and leaves high-quality content costly to produce. Markets then move towards an inefficient 'Polluted Information Equilibrium' arising from both production externalities and platform regulatory failures.<sup class="cite"><a href="#ref-22" aria-label="Reference 22">[22]</a></sup> Similarly, cultural analysts see this process as 'enshittification', with brands dragged into the 'slop' and raising concerns that AI models may fail as they re-train on their own 'slop' outputs.<sup class="cite"><a href="#ref-23" aria-label="Reference 23">[23]</a></sup><sup class="cite"><a href="#ref-24" aria-label="Reference 24">[24]</a></sup></p>
+
+    <h2>What does this mean for our economy?</h2>
+
+    <p>Three trends appear likely. First, as platforms impose tighter requirements for monetising content and ad markets become more discerning, the AI slop arbitrage will focus on its most economically efficient aspect – high-volume specialised content where AI-produced material is effectively indistinguishable from acceptably high-quality content. Second, as shown by marketplace data, there is already a dualised economy in which low-cost AI-enhanced and high-quality human-produced content differ in value – and video is likely to follow this pattern.<sup class="cite"><a href="#ref-25" aria-label="Reference 25">[25]</a></sup> Third, since the key product of the AI slop economy is 'brain rot' (to fuel demand for AI), effective regulation would need to target this underlying process rather than just the videos – a far more challenging task than modifying policies relating to monetisation.</p>
+
+    <h2>Conclusion</h2>
+
+    <p>To sum up, the 'aura farm' is a real, if ephemeral, business. Costs are close to zero, and ad revenues are indeed per thousand views. Skilled operators can construct a modest source of passive income, for as long as the AI slop arbitrage continues. Yet the median operator earns just a few hundred dollars per month, and the most successful operators (from among thousands) are single-digit in number. Most securely, however, profits go to those who sell 'shovels' to enable others to engage in this activity.<sup class="cite"><a href="#ref-10" aria-label="Reference 10">[10]</a></sup> And platforms are changing the rules faster than AI slop channels can respond.<sup class="cite"><a href="#ref-20" aria-label="Reference 20">[20]</a></sup> Overall, the economics of AI slop reveal that where content becomes free to produce, only attention, trust and distribution remain as scarce resources. AI slop represents industrialised exploitation of the first of these – and the trillion-dollar economy which it feeds suggests that this is just the beginning.<sup class="cite"><a href="#ref-2" aria-label="Reference 2">[2]</a></sup></p>
+
+  </article>
+
+  <div class="share-row">
+    <span class="tag-pill">AI &amp; the Attention Economy</span>
+    <a class="btn solid" href="https://econforyouth.com/articles"><span>More articles</span></a>
+  </div>
+
+  <!-- ================= REFERENCES ================= -->
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><a href="https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024" target="_blank" rel="noopener">Oxford University Press. (2024, December 2). 'Brain rot' named Oxford Word of the Year 2024.</a></li>
+      <li id="ref-2"><a href="https://blogs.lse.ac.uk/medialse/2026/07/20/how-brain-rot-fuels-the-trillion-dollar-ai-economy/" target="_blank" rel="noopener">Lee, H. H. (2026b, July 20). How brain rot fuels the trillion-dollar AI economy. <em>Media@LSE.</em></a></li>
+      <li id="ref-3"><a href="https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/" target="_blank" rel="noopener">Kapwing. (2025, November 28). <em>AI slop report: The global rise of low-quality AI videos.</em></a></li>
+      <li id="ref-4"><a href="https://www.theguardian.com/technology/2025/dec/27/more-than-20-of-videos-shown-to-new-youtube-users-are-ai-slop-study-finds" target="_blank" rel="noopener">Down, A. (2025, December 27). More than 20% of videos shown to new YouTube users are 'AI slop', study finds. <em>The Guardian.</em></a></li>
+      <li id="ref-5"><a href="https://doi.org/10.1177/14614448261448834" target="_blank" rel="noopener">Lee, H. H. (2026a). Brain rot: Cognitive decomposition as a structural externality of attention assetization. <em>New Media &amp; Society.</em></a></li>
+      <li id="ref-6"><a href="https://doi.org/10.1177/20539517261457419" target="_blank" rel="noopener">Çalışkan, K., &amp; MacKenzie, D. (2026). Economising attention: Markets and barter in video advertising platforms. <em>Big Data &amp; Society.</em></a></li>
+      <li id="ref-7"><a href="https://doi.org/10.1556/2006.2025.00241" target="_blank" rel="noopener">Tunca, S., Balcıoğlu, Y. S., Kamanlı, A. İ., Bilgen, A., &amp; Yılmaz, C. (2026). Operationalising brain rot on TikTok through linguistic, structural, and behavioural indicators of low-cognitive-value media content. <em>Journal of Behavioural Addictions.</em></a></li>
+      <li id="ref-8"><a href="https://doi.org/10.23900/artefactum.v25i2.2801" target="_blank" rel="noopener">de Lima, P. C., &amp; Cabral, J. R. (2026). The dramaturgy of the algorithm: The "fruit novela" phenomenon as an archetype of AI slop in the attention economy. <em>Revista de Estudos Interdisciplinares.</em></a></li>
+      <li id="ref-9"><a href="https://doi.org/10.33767/osf.io/xze26_v1" target="_blank" rel="noopener">Chateau, L. (2026). Italian brainrot as a GenAI meme: The evolution of slop and brainrot aesthetics in the digital cultural economy. <em>Convergence: The International Journal of Research into New Media Technologies.</em></a></li>
+      <li id="ref-10"><a href="https://hiviolet.ai/research/ai-content-farm-economics" target="_blank" rel="noopener">Korovkin, M. (2026, November 19). What does an AI content farm cost to run? $300 a month, $3 an hour. <em>Hi Violet.</em></a></li>
+      <li id="ref-11"><a href="https://plotclip.com/resources/what-ai-changed-short-videos" target="_blank" rel="noopener">Ville. (2026, November 3). What AI actually changed about making short videos – and what it didn't. <em>PlotClip.</em></a></li>
+      <li id="ref-12"><a href="https://doi.org/10.5281/zenodo.22802229" target="_blank" rel="noopener">Arsentev, E. (2026). <em>AI content engine economics: The cost of short-form video production by AI agents and by people</em> [Technical report]. Zenodo.</a></li>
+      <li id="ref-13"><a href="https://www.theguardian.com/technology/2025/jun/29/fake-diddy-ai-videos-youtube" target="_blank" rel="noopener">Silverman, C. (2025, June 29). Fake, AI-generated videos about the Diddy trial are raking in millions of views on YouTube. <em>The Guardian.</em></a></li>
+      <li id="ref-14"><a href="https://www.forbes.com/sites/kolawolesamueladebayo/2025/06/26/the-rise-of-six-figure-faceless-ai-video-creators/" target="_blank" rel="noopener">Adebayo, K. S. (2025, June 26). The rise of six-figure faceless AI video creators. <em>Forbes.</em></a></li>
+      <li id="ref-15"><a href="https://doi.org/10.1145/3704413.3764430" target="_blank" rel="noopener">Liu, Y., Zheng, Z., Wu, F., &amp; Chen, G. (2025). <em>Online contract design for creator economy in the era of GenAI.</em></a></li>
+      <li id="ref-16"><a href="https://doi.org/10.48550/arXiv.2609.15573" target="_blank" rel="noopener">Chen, Y., Li, F., &amp; Preuss, M. (2026). Algorithmic attention and content creation on social media platforms. <em>arXiv.</em></a></li>
+      <li id="ref-17"><a href="https://support.google.com/youtube/answer/1311392?hl=en" target="_blank" rel="noopener">YouTube. (n.d.). YouTube channel monetization policies. <em>YouTube Help.</em></a></li>
+      <li id="ref-18"><a href="https://adigitalboom.com/news/youtube-tightens-monetization-rules-on-ai-generated-content/" target="_blank" rel="noopener">Khirfan, D. (2025, July 10). YouTube monetisation policy: Is AI content allowed? <em>Digital Boom.</em></a></li>
+      <li id="ref-19"><a href="https://support.google.com/youtube/blog/356734251/response-to-creator-questions-about-ypp-policies-july-2025?hl=en" target="_blank" rel="noopener">YouTube. (2025, July). Response to creator questions about YPP policies (July 2025). <em>YouTube Community.</em></a></li>
+      <li id="ref-20"><a href="https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/" target="_blank" rel="noopener">Perez, S. (2026, July 20). YouTube clarifies policies around AI slop and upsetting videos. <em>TechCrunch.</em></a></li>
+      <li id="ref-21"><a href="https://www.searchenginejournal.com/youtubes-ai-slop-problem-and-how-marketers-can-compete/567297/" target="_blank" rel="noopener">Southern, M. G. (2026, March 2). YouTube's AI slop problem and how marketers can compete. <em>Search Engine Journal.</em></a></li>
+      <li id="ref-22"><a href="https://doi.org/10.48550/arXiv.2509.13729" target="_blank" rel="noopener">Zhang, Y., &amp; Zhang, T. (2025). The economics of information pollution in the age of AI: A general equilibrium approach to welfare, measurement, and policy. <em>arXiv.</em></a></li>
+      <li id="ref-23"><a href="https://doi.org/10.1201/9781042034529-13" target="_blank" rel="noopener">Łabuz, M. (2026). <em>Synthetic waste.</em> CRC Press.</a></li>
+      <li id="ref-24"><a href="https://doi.org/10.3145/infonomy.26.044" target="_blank" rel="noopener">Sidorenko-Bautista, P., &amp; Abellán-Hernández, M. (2026). From slopaganda to slopertising, or how marketing and advertising capitalise on slop and brainrot. <em>Infonomy.</em></a></li>
+      <li id="ref-25"><a href="https://doi.org/10.1093/qje/qjag058" target="_blank" rel="noopener">Goldberg, S. G., &amp; Lam, H. T. (2026). Generative AI and creative goods: Market expansion, crowd-out, and copyright. <em>The Quarterly Journal of Economics.</em></a></li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-cta">
+        <a href="https://ig.me/m/econforyouth" class="btn solid"><span>DM for collaborations</span></a>
+        <div class="foot-links">
+          <a href="https://econforyouth.com/#about">About</a>
+          <a href="https://econforyouth.com/#mission">Mission</a>
+          <a href="https://econforyouth.com/articles">Articles</a>
+          <a href="https://econforyouth.com/opportunities/volunteer">Volunteer</a>
+          <a href="https://instagram.com/econforyouth">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Econ For Youth — Student-Led Initiative</span>
+      <span>Exploring Economics Together Through Curiosity</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+
+  function revealPage(){ document.body.classList.add('loaded'); }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(revealPage);
+    setTimeout(revealPage, 600); 
+  } else {
+    revealPage();
+  }
+
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  const navBurger = document.getElementById('navBurger');
+  const mobileNav = document.getElementById('mobileNav');
+  function closeMobileNav(){
+    navBurger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    navBurger.setAttribute('aria-expanded','false');
+  }
+  navBurger.addEventListener('click', () => {
+    const isOpen = navBurger.classList.toggle('open');
+    mobileNav.classList.toggle('open', isOpen);
+    navBurger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', closeMobileNav);
+  });
+
+  if (window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('mousemove', (e) => {
+        const r = btn.getBoundingClientRect();
+        const x = (e.clientX - r.left - r.width / 2) * 0.18;
+        const y = (e.clientY - r.top - r.height / 2) * 0.3;
+        btn.style.transform = `translate(${x}px, ${y}px)`;
+      });
+      btn.addEventListener('mouseleave', () => { btn.style.transform = 'translate(0,0)'; });
+    });
+  }
+</script>
+</body>
+</html>
