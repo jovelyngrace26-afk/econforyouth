@@ -11,7 +11,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Our Identity &amp; Impact | Econ For Youth</title>
-<meta name="description" content="EconForYouth is an international, student-led economics publication. Meet our founder, our team, and our chapters across 16 countries, and see our impact.">
+<meta name="description" content="EconForYouth is an international, student-led economics publication. Meet our founder and team, explore our 7 chapters and volunteers from 22 countries, and see our impact.">
 <link rel="canonical" href="https://econforyouth.com/about/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Econ For Youth">
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://econforyouth.com/about/">
 <meta property="og:title" content="Our Identity &amp; Impact | Econ For Youth">
-<meta property="og:description" content="EconForYouth is an international, student-led economics publication. Meet our founder, our team, and our chapters across 16 countries, and see our impact.">
+<meta property="og:description" content="EconForYouth is an international, student-led economics publication. Meet our founder and team, explore our 7 chapters and volunteers from 22 countries, and see our impact.">
 <meta property="og:image" content="https://econforyouth.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -32,7 +32,7 @@
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Our Identity &amp; Impact | Econ For Youth">
-<meta name="twitter:description" content="EconForYouth is an international, student-led economics publication. Meet our founder, our team, and our chapters across 16 countries, and see our impact.">
+<meta name="twitter:description" content="EconForYouth is an international, student-led economics publication. Meet our founder and team, explore our 7 chapters and volunteers from 22 countries, and see our impact.">
 <meta name="twitter:image" content="https://econforyouth.com/assets/og-image.jpg">
 
 <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
@@ -504,7 +504,86 @@
   .foot-cta{display:flex; flex-direction:column; gap:16px; align-items:center; text-align:center;}
   .foot-links{font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.06em; display:flex; justify-content:center; gap:22px; flex-wrap:wrap;}
   .foot-bottom{display:flex; justify-content:space-between; padding-top:24px; font-family:var(--mono); font-size:11px; color:#a9b3ab; flex-wrap:wrap; gap:10px;}
+  nav.crumbs{position:static;display:none;padding:0;border:0;margin-bottom:20px;}
+  .crumbs ol{display:flex;gap:8px;list-style:none;font-size:13px;}
+  .crumbs li + li::before{content:"/";margin-right:8px;opacity:.5;}
+  .crumbs a{text-decoration:underline;}
+  .articles-hero p.founded-note{font-size:13px;}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://econforyouth.com/#organization",
+   "name": "Econ For Youth",
+   "alternateName": [
+    "EconForYouth",
+    "EFY"
+   ],
+   "url": "https://econforyouth.com/",
+   "slogan": "Exploring Economics Together Through Curiosity",
+   "description": "International, student-led economics publication with 7 chapters, 72 student volunteers, 22 countries represented and 170+ published pieces.",
+   "founder": {
+    "@id": "https://econforyouth.com/about/#jovelyn-grace"
+   },
+   "sameAs": [
+    "https://instagram.com/econforyouth"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://econforyouth.com/about/#jovelyn-grace",
+   "name": "Jovelyn Grace",
+   "url": "https://econforyouth.com/about/#founder",
+   "image": "https://econforyouth.com/about/assets/founder/jovelyn-grace.webp",
+   "jobTitle": "Founder and Executive Director",
+   "description": "Founder of EconForYouth, who designed and developed its website and digital platform.",
+   "worksFor": {
+    "@id": "https://econforyouth.com/#organization"
+   },
+   "knowsAbout": [
+    "Economics",
+    "Business"
+   ]
+  },
+  {
+   "@type": "AboutPage",
+   "@id": "https://econforyouth.com/about/#webpage",
+   "url": "https://econforyouth.com/about/",
+   "name": "Our Identity & Impact",
+   "about": {
+    "@id": "https://econforyouth.com/#organization"
+   },
+   "mentions": {
+    "@id": "https://econforyouth.com/about/#jovelyn-grace"
+   },
+   "breadcrumb": {
+    "@id": "https://econforyouth.com/about/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://econforyouth.com/about/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://econforyouth.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "About",
+     "item": "https://econforyouth.com/about/"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -545,14 +624,16 @@
 <!-- ================= IDENTITY & IMPACT HERO ================= -->
 <section class="articles-hero">
   <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="https://econforyouth.com/">Home</a></li><li aria-current="page">About</li></ol></nav>
     <div class="eyebrow reveal">/ About us</div>
     <h1 class="reveal">Our Identity &amp; Impact.</h1>
-    <p class="reveal">EconForYouth is an international team of students <em>working together to explore economics through curiosity.</em> Learn more about our founding, the people behind our work, our international chapters, and the impact of our collective efforts.</p>
+    <p class="reveal">EconForYouth is an international team of students <em>working together to explore economics through curiosity.</em> Learn more about our founding, the people behind our work, our chapters and international volunteers, and the impact of our collective efforts.</p>
+    <p class="reveal founded-note">— Founded by <a href="#founder"><u>Jovelyn Grace</u></a>, EFY has grown to 7 student-led chapters and 170+ published pieces.</p>
   </div>
 </section>
 
 <!-- ================= COUNTRY GALLERY ================= -->
-<section class="country-section" aria-label="Our international chapters">
+<section class="country-section" aria-label="Some of the countries our volunteers come from">
   <div class="country-gallery" id="countryGallery">
     <figure class="country-pic"><img src="assets/countries/india.webp" alt="India" decoding="async"></figure>
     <figure class="country-pic"><img src="assets/countries/indonesia.webp" alt="Indonesia" decoding="async"></figure>
@@ -579,7 +660,7 @@
     <div class="numbers-grid">
 
       <div class="numbers-left">
-        <h2 class="numbers-label reveal">By the numbers</h2>
+        <h2 class="numbers-label reveal">Our impact by the numbers</h2>
         <div class="numbers-globe" id="numbersGlobe" aria-hidden="true">
           <svg id="globe-svg" viewBox="40 40 320 320"></svg>
         </div>
@@ -609,7 +690,7 @@
 </section>
 
 <!-- ================= ABOUT THE FOUNDER ================= -->
-<section class="founder-section">
+<section class="founder-section" id="founder">
   <div class="wrap">
     <h2 class="reveal">About the Founder</h2>
     <div class="founder-profile reveal">
@@ -620,11 +701,11 @@
         <div class="founder-name">Jovelyn Grace</div>
         <div class="founder-title">Founder and Executive Director, EconForYouth</div>
         <div class="founder-desc">
-          <p><strong>Jovelyn Grace</strong> is the student founder of EconForYouth, with interests in economics, business, and the application of analytical thinking to real-world issues. She is particularly interested in how ideas translate into real-world decisions and how economic and business concepts shape everyday life.</p>
-          <p>Her curiosity and search for opportunities to explore these interests alongside other students led her to establish EconForYouth (EFY), an international, student-led publication guided by the motto,</p>
+          <p><strong>Jovelyn Grace</strong> is the founder and Executive Director of EconForYouth, an international, student-led economics publication with 7 chapters and a team of volunteers from 22 countries.</p>
+          <p>Her curiosity about economics and business, and her search for opportunities to explore them alongside other students, led her to establish EconForYouth (EFY), an international, student-led publication guided by the motto,</p>
           <blockquote>Exploring Economics Together Through Curiosity.</blockquote>
           <p>The motto reflects her belief that learning should begin with curiosity and extend through independent exploration. Having once sought opportunities to expand her knowledge alongside other students, she wanted to create a platform where others could pursue their interests and develop their own ideas.</p>
-          <p>Jovelyn independently designed and developed the EconForYouth website and digital platform, establishing the foundation for students to publish their work and contribute their perspectives. As Founder and Executive Director, she continues to guide the organization’s development, working with its international team to expand its educational work and maintain an environment where students can take initiative and develop their interests through their contributions to the publication.</p>
+          <p>Jovelyn independently designed and developed the EconForYouth website and digital platform, establishing the foundation for students to publish their work and contribute their perspectives. Jovelyn Grace continues to guide the organization’s development, working with its international team to expand its educational work and maintain an environment where students can take initiative and develop their interests through their contributions to the publication.</p>
         </div>
       </div>
     </div>
@@ -632,7 +713,7 @@
 </section>
 
 <!-- ================= OUR TEAM ================= -->
-<section class="team-section">
+<section class="team-section" data-nosnippet>
   <div class="wrap">
     <h2 class="reveal">Our Team</h2>
     <div class="team-grid">
@@ -681,7 +762,6 @@
             <li class="team-name">Anushka Pareek</li>
             <li class="team-name">Hania Ahmed</li>
             <li class="team-name">Fazil Bahoor</li>
-            <li class="team-name">Hania Ahmed</li>
             <li class="team-name">Natálie Doubková</li>
             <li class="team-name">Mau Dung Nguyen</li>
 
